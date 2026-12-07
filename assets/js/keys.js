@@ -74,7 +74,11 @@
         t.innerHTML = re ? escHtml(t.dataset.raw).replace(re, '<mark>$1</mark>') : escHtml(t.dataset.raw);
         if (ok) visible.push(r);
       });
-      $$('.group').forEach(function (g) { g.hidden = !$$('.row:not([hidden])', g).length; });
+      $$('.group').forEach(function (g) {
+        var has = $$('.row:not([hidden])', g).length;
+        g.hidden = !has;
+        if (q || kind !== 'all') { g.open = has > 0; }
+      });
       if (grepN) grepN.textContent = (q || kind !== 'all') ? visible.length + '/' + rowsAll.length : '';
       if (empty) empty.hidden = visible.length > 0;
       select(visible.length ? Math.min(Math.max(sel, 0), visible.length - 1) : -1, false, sel < 0);
@@ -87,6 +91,7 @@
       if (i < 0 || !visible[i]) { slSec.textContent = '0 entries'; return; }
       var r = visible[i];
       r.classList.add('is-sel');
+      var det = r.closest('details'); if (det && !det.open) det.open = true;
       slSec.textContent = (i + 1) + '/' + visible.length + '  ' + $('.row-title', r).dataset.raw;
       if (scroll) {
         var b = r.getBoundingClientRect(), top = 80, bot = innerHeight - 60;

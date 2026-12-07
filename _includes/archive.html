@@ -17,12 +17,16 @@
       {%- assign groups = docs | group_by: include.group | sort: 'name' -%}
       {%- for g in groups -%}
         {%- assign items = g.items | sort: 'date' -%}
-        <div class="group">
-          <div class="group-head">{{ g.name | default: 'khác' }} <span>{{ items.size }} {% if items.size == 1 %}bài{% else %}bài{% endif %}</span></div>
+        <details class="group">
+          <summary class="group-head">
+            <span class="group-arrow">▸</span>
+            {{ g.name | default: 'khác' }}
+            <span class="group-count">{{ items.size }} bài</span>
+          </summary>
           <ol class="rows">
             {%- for p in items -%}{% include post-row.html p=p hide_kind=true idx=forloop.index %}{%- endfor -%}
           </ol>
-        </div>
+        </details>
       {%- endfor -%}
       <div style="height:80px"></div>
     {%- else -%}
