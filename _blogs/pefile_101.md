@@ -19,6 +19,9 @@ Quy tắc đặt tên thuộc tính:
 - Các cấu trúc cơ bản của PE file được truy cập dưới dạng uppercase attribute và cùng tên với định nghĩa gốc (vd: DOS_HEADER,...).
 - Các processed elements như Import Table, Export Table sử dụng lowercase để phân biệt (vd: sections,...)
 
+![Bản đồ cấu trúc PE và thuộc tính pefile tương ứng](/assets/images/blogs/pefile/pefile-object-map.svg)
+
+
 ## Module & Core Classes
 
 ### Module `pefile`
@@ -129,6 +132,9 @@ pe = pefile.PE(data=raw_pe_bytes)
     - `pe.full_load()`: Nạp lại toàn bộ các cấu trúc còn lại
     - `pe.parse_data_directories()`: Nạp có chọn lọc các thư mục dữ liệu cụ thể
 
+![Các chế độ nạp của pefile](/assets/images/blogs/pefile/pefile-load-modes.svg)
+
+
 ### Phân tích từng Data Directories (`parse_data_directories`)
 
 ```python
@@ -229,6 +235,9 @@ for exp in pe.DIRECTORY_ENTRY_EXPORT.symbols:
     print('Address:', hex(address), 'Name:', exp.name, 'Ordinal:', exp.ordinal)
 ```
 
+![Cây đối tượng Import và Export trong pefile](/assets/images/blogs/pefile/pefile-import-export.svg)
+
+
 #### Resource Directory `DIRECTORY_ENTRY_RESOURCE`
 
 Dữ liệu tài nguyên được phân cấp theo mô hình cây 3 tầng:
@@ -238,6 +247,9 @@ Dữ liệu tài nguyên được phân cấp theo mô hình cây 3 tầng:
 2. **Level 2**: phân nhánh và trỏ tới danh sách tài nguyên dựa theo `type` hoặc định danh (ID)
 
 3. Level 3: cấu trúc `IMAGE_RESOURCE_DATA_ENTRY` trỏ trực tiếp đến vùng dữ liệu thực tế của tài nguyên trong file
+
+![Cây resource 3 tầng trong pefile](/assets/images/blogs/pefile/pefile-resource-tree.svg)
+
 
 #### Đọc Resource String `RT_STRING` - Type 6
 
@@ -281,6 +293,9 @@ Chuyển đổi RVA <-> File Offset:
 Xác định Section chứa địa chỉ
 - `pe.get_section_by_rva(rva)`: tìm và trả về object Section bao bọc địa chỉ RVA đó
 - `pe.get_section_by_offset(offset)`: tìm và trả về object Section bao bọc vị trí File Offset đó
+
+![Ba hệ địa chỉ và hàm pefile tương ứng](/assets/images/blogs/pefile/pefile-address-api.svg)
+
 
 ### Đọc dữ liệu theo kiểu dữ liệu
 
@@ -361,6 +376,9 @@ Tạo chuỗi nhận dạng cho các file nhị phân mới:
 
 `peutils.is_probably_packed(pe)`: Trả về True nếu dữ liệu có dấu hiệu nén/mã hóa trong các section chiếm trên 20% tổng dung lượng file (dựa trên mức độ hỗn loạn/entropy dữ liệu).
 
+![Cách peutils.is_probably_packed tính](/assets/images/blogs/pefile/peutils-is-packed.svg)
+
+
 `peutils.is_suspicious(pe)`: Trả về True khi phát hiện các đặc điểm bất thường điển hình của mã độc:
 
 - Bảng Import Table nằm ở vị trí kỳ lạ (ngoài các section thông thường).
@@ -410,4 +428,7 @@ Lưu ra file mới `pe.write(filename='modified_file.exe')`
 **Không dịch chuyển cấu trúc**: Thư viện không tự động dời các section phía sau để mở rộng khoảng trống khi thêm section mới hoặc chèn cấu trúc vượt quá vùng trống liền kề.
 
 **Ứng dụng thực tế**: Lý tưởng để vá header bị cố tình làm biến dạng (malformed headers), giúp các công cụ dịch ngược như IDA Pro hay Ghidra khôi phục khả năng phân tích bình thường.
+
+![pefile vá tại chỗ được, chèn thêm thì không](/assets/images/blogs/pefile/pefile-write.svg)
+
 

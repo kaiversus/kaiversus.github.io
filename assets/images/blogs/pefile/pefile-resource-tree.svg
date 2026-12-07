@@ -1,0 +1,3948 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="900pt" height="590pt" viewBox="0 0 900 590" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 590 
+L 900 590 
+L 900 0 
+L 0 0 
+z
+" style="fill: #101411"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31 133 
+L 195 133 
+Q 198 133 198 136 
+L 198 156 
+Q 198 159 195 159 
+L 31 159 
+Q 28 159 28 156 
+L 28 136 
+Q 28 133 31 133 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #2a322c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31 167 
+L 195 167 
+Q 198 167 198 170 
+L 198 190 
+Q 198 193 195 193 
+L 31 193 
+Q 28 193 28 190 
+L 28 170 
+Q 28 167 31 167 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #2a322c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 31 235 
+L 195 235 
+Q 198 235 198 238 
+L 198 258 
+Q 198 261 195 261 
+L 31 261 
+Q 28 261 28 258 
+L 28 238 
+Q 28 235 31 235 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #392e2b; stroke: #f2a7a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 31 317 
+L 195 317 
+Q 198 317 198 320 
+L 198 340 
+Q 198 343 195 343 
+L 31 343 
+Q 28 343 28 340 
+L 28 320 
+Q 28 317 31 317 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #3a443d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 31 351 
+L 195 351 
+Q 198 351 198 354 
+L 198 374 
+Q 198 377 195 377 
+L 31 377 
+Q 28 377 28 374 
+L 28 354 
+Q 28 351 31 351 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #2a322c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 253 213 
+L 397 213 
+Q 400 213 400 216 
+L 400 236 
+Q 400 239 397 239 
+L 253 239 
+Q 250 239 250 236 
+L 250 216 
+Q 250 213 253 213 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #3a443d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 253 257 
+L 397 257 
+Q 400 257 400 260 
+L 400 280 
+Q 400 283 397 283 
+L 253 283 
+Q 250 283 250 280 
+L 250 260 
+Q 250 257 253 257 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #392e2b; stroke: #f2a7a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 253 317 
+L 397 317 
+Q 400 317 400 320 
+L 400 340 
+Q 400 343 397 343 
+L 253 343 
+Q 250 343 250 340 
+L 250 320 
+Q 250 317 253 317 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #3a443d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 463 213 
+L 587 213 
+Q 590 213 590 216 
+L 590 236 
+Q 590 239 587 239 
+L 463 239 
+Q 460 239 460 236 
+L 460 216 
+Q 460 213 463 213 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #3a443d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 463 257 
+L 587 257 
+Q 590 257 590 260 
+L 590 280 
+Q 590 283 587 283 
+L 463 283 
+Q 460 283 460 280 
+L 460 260 
+Q 460 257 463 257 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #392e2b; stroke: #f2a7a0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 463 317 
+L 587 317 
+Q 590 317 590 320 
+L 590 340 
+Q 590 343 587 343 
+L 463 343 
+Q 460 343 460 340 
+L 460 320 
+Q 460 317 463 317 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #3a443d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 654 236 
+L 868 236 
+Q 872 236 872 240 
+L 872 306 
+Q 872 310 868 310 
+L 654 310 
+Q 650 310 650 306 
+L 650 240 
+Q 650 236 654 236 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #392e2b; stroke: #f2a7a0; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 32 394 
+L 868 394 
+Q 872 394 872 398 
+L 872 520 
+Q 872 524 868 524 
+L 32 524 
+Q 28 524 28 520 
+L 28 398 
+Q 28 394 32 394 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #161b17; stroke: #2a322c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 31 544 
+L 869 544 
+Q 872 544 872 547 
+L 872 571 
+Q 872 574 869 574 
+L 31 574 
+Q 28 574 28 571 
+L 28 547 
+Q 28 544 31 544 
+z
+" clip-path="url(#pd5f0b7b6d6)" style="fill: #1a251d; stroke: #426b4f; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 28 120 
+L 872 120 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #2a322c; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 198 248 
+L 224 248 
+L 224 226 
+L 250 226 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #3a443d; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 198 248 
+L 224 248 
+L 224 270 
+L 250 270 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #f2a7a0; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 198 330 
+L 224 330 
+L 224 330 
+L 250 330 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #3a443d; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 400 226 
+L 430 226 
+L 430 226 
+L 460 226 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #3a443d; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 400 270 
+L 430 270 
+L 430 270 
+L 460 270 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #f2a7a0; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 400 330 
+L 430 330 
+L 430 330 
+L 460 330 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #3a443d; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 590 270 
+L 620 270 
+L 620 270 
+L 650 270 
+" clip-path="url(#pd5f0b7b6d6)" style="fill: none; stroke: #f2a7a0; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <!-- DIRECTORY_ENTRY_RESOURCE: cây 3 tầng -->
+    <g style="fill: #e4ece6" transform="translate(28 36.707031) scale(0.17 -0.17)">
+     <defs>
+      <path id="SegoeUI-Semibold-44" d="M 553 0 
+L 553 4481 
+L 1847 4481 
+Q 4325 4481 4325 2297 
+Q 4325 1259 3637 629 
+Q 2950 0 1794 0 
+L 553 0 
+z
+M 1294 3850 
+L 1294 628 
+L 1888 628 
+Q 2672 628 3108 1059 
+Q 3544 1491 3544 2278 
+Q 3544 3850 1916 3850 
+L 1294 3850 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-49" d="M 1316 0 
+L 550 0 
+L 550 4481 
+L 1316 4481 
+L 1316 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-52" d="M 4016 0 
+L 3147 0 
+L 2431 1200 
+Q 2334 1366 2242 1483 
+Q 2150 1600 2054 1675 
+Q 1959 1750 1846 1784 
+Q 1734 1819 1594 1819 
+L 1294 1819 
+L 1294 0 
+L 553 0 
+L 553 4481 
+L 2028 4481 
+Q 2344 4481 2609 4406 
+Q 2875 4331 3072 4179 
+Q 3269 4028 3380 3801 
+Q 3491 3575 3491 3272 
+Q 3491 3034 3420 2836 
+Q 3350 2638 3220 2483 
+Q 3091 2328 2908 2218 
+Q 2725 2109 2497 2050 
+L 2497 2038 
+Q 2619 1969 2709 1886 
+Q 2800 1803 2881 1715 
+Q 2963 1628 3042 1517 
+Q 3122 1406 3219 1259 
+L 4016 0 
+z
+M 1294 3878 
+L 1294 2422 
+L 1913 2422 
+Q 2084 2422 2229 2475 
+Q 2375 2528 2481 2628 
+Q 2588 2728 2647 2872 
+Q 2706 3016 2706 3194 
+Q 2706 3516 2503 3697 
+Q 2300 3878 1919 3878 
+L 1294 3878 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-45" d="M 3069 0 
+L 553 0 
+L 553 4481 
+L 2969 4481 
+L 2969 3850 
+L 1297 3850 
+L 1297 2581 
+L 2838 2581 
+L 2838 1953 
+L 1297 1953 
+L 1297 628 
+L 3069 628 
+L 3069 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-43" d="M 3678 188 
+Q 3172 -75 2419 -75 
+Q 1444 -75 856 540 
+Q 269 1156 269 2156 
+Q 269 3231 930 3893 
+Q 1591 4556 2600 4556 
+Q 3250 4556 3678 4372 
+L 3678 3634 
+Q 3225 3903 2678 3903 
+Q 1950 3903 1498 3437 
+Q 1047 2972 1047 2194 
+Q 1047 1453 1469 1014 
+Q 1891 575 2578 575 
+Q 3213 575 3678 875 
+L 3678 188 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-54" d="M 3428 3850 
+L 2141 3850 
+L 2141 0 
+L 1397 0 
+L 1397 3850 
+L 113 3850 
+L 113 4481 
+L 3428 4481 
+L 3428 3850 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-4f" d="M 2400 -75 
+Q 1431 -75 848 553 
+Q 266 1181 266 2188 
+Q 266 3269 859 3912 
+Q 1453 4556 2472 4556 
+Q 3416 4556 3992 3931 
+Q 4569 3306 4569 2297 
+Q 4569 1200 3978 562 
+Q 3388 -75 2400 -75 
+z
+M 2434 3903 
+Q 1819 3903 1433 3443 
+Q 1047 2984 1047 2234 
+Q 1047 1488 1422 1031 
+Q 1797 575 2403 575 
+Q 3047 575 3419 1009 
+Q 3791 1444 3791 2225 
+Q 3791 3028 3430 3465 
+Q 3069 3903 2434 3903 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-59" d="M 3675 4481 
+L 2206 1628 
+L 2206 0 
+L 1463 0 
+L 1463 1613 
+L 31 4481 
+L 878 4481 
+L 1759 2559 
+Q 1775 2525 1853 2300 
+L 1863 2300 
+Q 1891 2400 1966 2559 
+L 2888 4481 
+L 3675 4481 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-5f" d="M 2656 -928 
+L 0 -928 
+L 0 -556 
+L 2656 -556 
+L 2656 -928 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-4e" d="M 4353 0 
+L 3541 0 
+L 1400 3294 
+Q 1319 3419 1266 3553 
+L 1247 3553 
+Q 1272 3409 1272 2938 
+L 1272 0 
+L 553 0 
+L 553 4481 
+L 1419 4481 
+L 3488 1266 
+Q 3619 1066 3656 991 
+L 3669 991 
+Q 3638 1169 3638 1594 
+L 3638 4481 
+L 4353 4481 
+L 4353 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-53" d="M 347 178 
+L 347 944 
+Q 450 850 592 775 
+Q 734 700 893 648 
+Q 1053 597 1212 569 
+Q 1372 541 1506 541 
+Q 1975 541 2204 697 
+Q 2434 853 2434 1150 
+Q 2434 1309 2357 1426 
+Q 2281 1544 2143 1641 
+Q 2006 1738 1820 1827 
+Q 1634 1916 1422 2013 
+Q 1194 2134 997 2259 
+Q 800 2384 654 2536 
+Q 509 2688 426 2878 
+Q 344 3069 344 3325 
+Q 344 3641 486 3873 
+Q 628 4106 861 4257 
+Q 1094 4409 1391 4482 
+Q 1688 4556 1997 4556 
+Q 2700 4556 3022 4397 
+L 3022 3663 
+Q 2641 3938 2041 3938 
+Q 1875 3938 1711 3906 
+Q 1547 3875 1417 3803 
+Q 1288 3731 1206 3618 
+Q 1125 3506 1125 3347 
+Q 1125 3197 1187 3087 
+Q 1250 2978 1370 2887 
+Q 1491 2797 1664 2711 
+Q 1838 2625 2066 2525 
+Q 2300 2403 2508 2268 
+Q 2716 2134 2873 1971 
+Q 3031 1809 3123 1611 
+Q 3216 1413 3216 1159 
+Q 3216 819 3078 584 
+Q 2941 350 2708 203 
+Q 2475 56 2172 -9 
+Q 1869 -75 1531 -75 
+Q 1419 -75 1255 -58 
+Q 1091 -41 919 -8 
+Q 747 25 594 72 
+Q 441 119 347 178 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-55" d="M 4000 1813 
+Q 4000 -75 2213 -75 
+Q 500 -75 500 1741 
+L 500 4481 
+L 1244 4481 
+L 1244 1894 
+Q 1244 575 2269 575 
+Q 3256 575 3256 1847 
+L 3256 4481 
+L 4000 4481 
+L 4000 1813 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-3a" d="M 772 -69 
+Q 584 -69 453 54 
+Q 322 178 322 350 
+Q 322 525 453 650 
+Q 584 775 772 775 
+Q 963 775 1095 650 
+Q 1228 525 1228 350 
+Q 1228 178 1095 54 
+Q 963 -69 772 -69 
+z
+M 772 2403 
+Q 584 2403 453 2526 
+Q 322 2650 322 2822 
+Q 322 2997 453 3122 
+Q 584 3247 772 3247 
+Q 963 3247 1095 3122 
+Q 1228 2997 1228 2822 
+Q 1228 2650 1095 2526 
+Q 963 2403 772 2403 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-20" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-63" d="M 2763 147 
+Q 2378 -75 1853 -75 
+Q 1141 -75 703 370 
+Q 266 816 266 1525 
+Q 266 2316 736 2795 
+Q 1206 3275 1994 3275 
+Q 2431 3275 2766 3122 
+L 2766 2447 
+Q 2431 2697 2053 2697 
+Q 1594 2697 1300 2386 
+Q 1006 2075 1006 1572 
+Q 1006 1075 1282 787 
+Q 1559 500 2025 500 
+Q 2416 500 2763 778 
+L 2763 147 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-e2" d="M 2928 0 
+L 2225 0 
+L 2225 500 
+L 2213 500 
+Q 1881 -75 1241 -75 
+Q 769 -75 501 181 
+Q 234 438 234 859 
+Q 234 1766 1278 1916 
+L 2228 2050 
+Q 2228 2734 1578 2734 
+Q 1006 2734 547 2341 
+L 547 2975 
+Q 1053 3275 1716 3275 
+Q 2928 3275 2928 2081 
+L 2928 0 
+z
+M 2228 1572 
+L 1556 1478 
+Q 1244 1438 1086 1327 
+Q 928 1216 928 938 
+Q 928 734 1073 604 
+Q 1219 475 1463 475 
+Q 1794 475 2011 708 
+Q 2228 941 2228 1294 
+L 2228 1572 
+z
+M 2669 3763 
+L 2169 3763 
+L 1666 4422 
+L 1176 3763 
+L 691 3763 
+L 1391 4788 
+L 1966 4788 
+L 2669 3763 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-79" d="M 3244 3200 
+L 1800 -513 
+Q 1350 -1506 538 -1506 
+Q 309 -1506 156 -1466 
+L 156 -863 
+Q 328 -919 469 -919 
+Q 875 -919 1075 -519 
+L 1291 6 
+L 19 3200 
+L 822 3200 
+L 1584 875 
+Q 1597 831 1641 644 
+L 1656 644 
+Q 1672 716 1713 869 
+L 2513 3200 
+L 3244 3200 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-33" d="M 384 166 
+L 384 847 
+Q 822 500 1372 500 
+Q 1819 500 2086 703 
+Q 2353 906 2353 1253 
+Q 2353 2016 1188 2016 
+L 841 2016 
+L 841 2597 
+L 1172 2597 
+Q 2206 2597 2206 3316 
+Q 2206 3978 1400 3978 
+Q 950 3978 553 3656 
+L 553 4300 
+Q 1009 4556 1631 4556 
+Q 2228 4556 2587 4256 
+Q 2947 3956 2947 3488 
+Q 2947 2603 2047 2350 
+L 2047 2338 
+Q 2531 2291 2812 1998 
+Q 3094 1706 3094 1269 
+Q 3094 666 2641 295 
+Q 2188 -75 1447 -75 
+Q 781 -75 384 166 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-74" d="M 2159 34 
+Q 1947 -72 1600 -72 
+Q 669 -72 669 822 
+L 669 2631 
+L 134 2631 
+L 134 3200 
+L 669 3200 
+L 669 3941 
+L 1394 4147 
+L 1394 3200 
+L 2159 3200 
+L 2159 2631 
+L 1394 2631 
+L 1394 1031 
+Q 1394 747 1497 625 
+Q 1600 503 1841 503 
+Q 2025 503 2159 609 
+L 2159 34 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-1ea7" d="M 2928 0 
+L 2225 0 
+L 2225 500 
+L 2213 500 
+Q 1881 -75 1241 -75 
+Q 769 -75 501 181 
+Q 234 438 234 859 
+Q 234 1766 1278 1916 
+L 2228 2050 
+Q 2228 2734 1578 2734 
+Q 1006 2734 547 2341 
+L 547 2975 
+Q 1053 3275 1716 3275 
+Q 2928 3275 2928 2081 
+L 2928 0 
+z
+M 2228 1572 
+L 1556 1478 
+Q 1244 1438 1086 1327 
+Q 928 1216 928 938 
+Q 928 734 1073 604 
+Q 1219 475 1463 475 
+Q 1794 475 2011 708 
+Q 2228 941 2228 1294 
+L 2228 1572 
+z
+M 983 4281 
+L 489 4281 
+L -264 5050 
+L 420 5050 
+L 983 4281 
+z
+M 739 3806 
+L 1429 4588 
+L 1995 4588 
+L 2686 3806 
+L 2211 3806 
+L 1726 4253 
+L 1229 3806 
+L 739 3806 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-6e" d="M 3322 0 
+L 2597 0 
+L 2597 1803 
+Q 2597 2700 1963 2700 
+Q 1631 2700 1415 2451 
+Q 1200 2203 1200 1825 
+L 1200 0 
+L 472 0 
+L 472 3200 
+L 1200 3200 
+L 1200 2669 
+L 1213 2669 
+Q 1572 3275 2250 3275 
+Q 2772 3275 3047 2936 
+Q 3322 2597 3322 1956 
+L 3322 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SegoeUI-Semibold-67" d="M 3384 256 
+Q 3384 -1506 1613 -1506 
+Q 988 -1506 522 -1297 
+L 522 -634 
+Q 1047 -934 1519 -934 
+Q 2659 -934 2659 188 
+L 2659 538 
+L 2647 538 
+Q 2288 -75 1566 -75 
+Q 981 -75 623 351 
+Q 266 778 266 1497 
+Q 266 2313 650 2794 
+Q 1034 3275 1706 3275 
+Q 2341 3275 2647 2756 
+L 2659 2756 
+L 2659 3200 
+L 3384 3200 
+L 3384 256 
+z
+M 2666 1466 
+L 2666 1881 
+Q 2666 2219 2442 2458 
+Q 2219 2697 1884 2697 
+Q 1472 2697 1239 2392 
+Q 1006 2088 1006 1541 
+Q 1006 1069 1229 786 
+Q 1453 503 1822 503 
+Q 2197 503 2431 773 
+Q 2666 1044 2666 1466 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#SegoeUI-Semibold-44"/>
+     <use xlink:href="#SegoeUI-Semibold-49" transform="translate(71.728516 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-52" transform="translate(100.878906 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-45" transform="translate(163.134766 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-43" transform="translate(214.892578 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-54" transform="translate(277.001953 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-4f" transform="translate(328.052734 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-52" transform="translate(403.638672 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-59" transform="translate(464.394531 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-5f" transform="translate(522.109375 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-45" transform="translate(563.613281 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-4e" transform="translate(615.371094 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-54" transform="translate(692.080078 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-52" transform="translate(747.255859 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-59" transform="translate(808.011719 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-5f" transform="translate(865.726562 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-52" transform="translate(907.230469 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-45" transform="translate(969.486328 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-53" transform="translate(1021.244141 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-4f" transform="translate(1075.6875 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-55" transform="translate(1151.273438 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-52" transform="translate(1221.585938 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-43" transform="translate(1282.591797 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-45" transform="translate(1344.701172 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-3a" transform="translate(1396.458984 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-20" transform="translate(1420.580078 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-63" transform="translate(1448.070312 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-e2" transform="translate(1495.091797 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-79" transform="translate(1547.289062 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-20" transform="translate(1598.119141 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-33" transform="translate(1625.609375 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-20" transform="translate(1681.126953 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-74" transform="translate(1708.617188 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-1ea7" transform="translate(1744.75 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-6e" transform="translate(1796.947266 0)"/>
+     <use xlink:href="#SegoeUI-Semibold-67" transform="translate(1855.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- Type → Name/ID → Language → dữ liệu. Malware hay giấu payload trong RT_RCDATA -->
+    <g style="fill: #66716a" transform="translate(28 58.54875) scale(0.115 -0.115)">
+     <defs>
+      <path id="CascadiaMono-Roman-54" d="M 1563 0 
+L 1563 4438 
+L 2188 4438 
+L 2188 0 
+L 1563 0 
+z
+M 250 3844 
+L 250 4438 
+L 3500 4438 
+L 3500 3844 
+L 250 3844 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-79" d="M 234 -1500 
+L 203 -906 
+L 722 -844 
+Q 1050 -803 1283 -665 
+Q 1516 -528 1681 -257 
+Q 1847 13 1972 450 
+L 2797 3313 
+L 3484 3313 
+L 2528 294 
+Q 2341 -300 2108 -662 
+Q 1875 -1025 1558 -1206 
+Q 1241 -1388 797 -1438 
+L 234 -1500 
+z
+M 1491 0 
+L 172 3313 
+L 859 3313 
+L 1941 500 
+L 2041 500 
+L 2041 0 
+L 1491 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-70" d="M 525 -1438 
+L 525 3313 
+L 1125 3313 
+L 1188 2613 
+L 1188 -1438 
+L 525 -1438 
+z
+M 2128 -63 
+Q 1747 -63 1514 112 
+Q 1281 288 1250 600 
+L 963 600 
+L 1188 1544 
+Q 1188 1031 1389 765 
+Q 1591 500 1981 500 
+Q 2381 500 2587 784 
+Q 2794 1069 2794 1625 
+Q 2794 2213 2587 2513 
+Q 2381 2813 1981 2813 
+Q 1591 2813 1389 2547 
+Q 1188 2281 1188 1769 
+L 963 2713 
+L 1219 2713 
+Q 1263 3025 1502 3200 
+Q 1741 3375 2128 3375 
+Q 2781 3375 3115 2931 
+Q 3450 2488 3450 1625 
+Q 3450 794 3115 365 
+Q 2781 -63 2128 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-65" d="M 2194 -63 
+Q 1347 -63 886 382 
+Q 425 828 425 1663 
+Q 425 2475 815 2925 
+Q 1206 3375 1919 3375 
+Q 2591 3375 2958 2969 
+Q 3325 2563 3325 1788 
+Q 3325 1559 3306 1363 
+L 981 1363 
+L 981 1869 
+L 2725 1869 
+Q 2725 2316 2512 2555 
+Q 2300 2794 1925 2794 
+Q 1503 2794 1270 2506 
+Q 1038 2219 1038 1694 
+Q 1038 1119 1358 819 
+Q 1678 519 2269 519 
+Q 2475 519 2675 542 
+Q 2875 566 3081 606 
+L 3163 25 
+Q 2869 -31 2625 -47 
+Q 2381 -63 2194 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-20" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-2192" d="M 313 1925 
+L 313 2506 
+L 3281 2506 
+L 3281 1925 
+L 313 1925 
+z
+M 2156 584 
+L 1750 944 
+L 2944 2188 
+L 2944 2244 
+L 1750 3481 
+L 2156 3841 
+L 3550 2406 
+L 3550 2025 
+L 2156 584 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-4e" d="M 2500 0 
+L 1125 3375 
+L 838 3375 
+L 838 4438 
+L 1250 4438 
+L 2625 1063 
+L 2781 1063 
+L 2781 0 
+L 2500 0 
+z
+M 463 0 
+L 463 4438 
+L 1063 4438 
+L 1063 0 
+L 463 0 
+z
+M 2688 0 
+L 2688 4438 
+L 3288 4438 
+L 3288 0 
+L 2688 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-61" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-6d" d="M 2738 0 
+L 2738 2531 
+Q 2738 2875 2481 2875 
+Q 2156 2875 2156 2425 
+L 1931 2900 
+L 2188 2900 
+Q 2203 3094 2342 3234 
+Q 2481 3375 2744 3375 
+Q 3088 3375 3244 3190 
+Q 3400 3006 3400 2594 
+L 3400 0 
+L 2738 0 
+z
+M 350 0 
+L 350 3313 
+L 938 3313 
+L 1013 2613 
+L 1013 0 
+L 350 0 
+z
+M 1594 0 
+L 1594 2594 
+Q 1594 2875 1331 2875 
+Q 1013 2875 1013 2425 
+L 819 2900 
+L 1031 2900 
+Q 1069 3375 1600 3375 
+Q 1859 3375 2007 3197 
+Q 2156 3019 2156 2656 
+L 2156 0 
+L 1594 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-2f" d="M 356 -594 
+L 2869 5031 
+L 3531 5031 
+L 1019 -594 
+L 356 -594 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-49" d="M 1559 0 
+L 1559 4438 
+L 2184 4438 
+L 2184 0 
+L 1559 0 
+z
+M 525 0 
+L 525 594 
+L 3225 594 
+L 3225 0 
+L 525 0 
+z
+M 525 3844 
+L 525 4438 
+L 3225 4438 
+L 3225 3844 
+L 525 3844 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-44" d="M 1019 0 
+L 1019 594 
+L 1513 594 
+Q 2197 594 2542 984 
+Q 2888 1375 2888 2156 
+Q 2888 3003 2542 3423 
+Q 2197 3844 1513 3844 
+L 1031 3844 
+L 956 4438 
+L 1513 4438 
+Q 3544 4438 3544 2156 
+Q 3544 0 1513 0 
+L 1019 0 
+z
+M 438 0 
+L 438 4438 
+L 1063 4438 
+L 1063 0 
+L 438 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-4c" d="M 500 0 
+L 500 4438 
+L 1125 4438 
+L 1125 0 
+L 500 0 
+z
+M 500 0 
+L 500 594 
+L 3438 594 
+L 3438 0 
+L 500 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-6e" d="M 2563 0 
+L 2563 2156 
+Q 2563 2456 2406 2618 
+Q 2250 2781 1969 2781 
+Q 1188 2781 1188 1863 
+L 994 2713 
+L 1250 2713 
+Q 1278 3047 1493 3211 
+Q 1709 3375 2125 3375 
+Q 2650 3375 2937 3056 
+Q 3225 2738 3225 2156 
+L 3225 0 
+L 2563 0 
+z
+M 525 0 
+L 525 3313 
+L 1125 3313 
+L 1188 2613 
+L 1188 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-67" d="M 569 -1494 
+L 538 -888 
+L 1600 -856 
+Q 2103 -841 2331 -578 
+Q 2559 -316 2563 194 
+L 2563 2613 
+L 2625 3313 
+L 3225 3313 
+L 3225 294 
+Q 3225 -591 2822 -1012 
+Q 2419 -1434 1538 -1463 
+L 569 -1494 
+z
+M 1622 -63 
+Q 972 -63 636 365 
+Q 300 794 300 1625 
+Q 300 2488 636 2931 
+Q 972 3375 1622 3375 
+Q 2009 3375 2250 3200 
+Q 2491 3025 2531 2713 
+L 2788 2713 
+L 2563 1769 
+Q 2563 2281 2361 2547 
+Q 2159 2813 1769 2813 
+Q 1369 2813 1162 2513 
+Q 956 2213 956 1625 
+Q 956 1069 1162 784 
+Q 1369 500 1769 500 
+Q 2159 500 2361 765 
+Q 2563 1031 2563 1544 
+L 2788 600 
+L 2500 600 
+Q 2469 288 2236 112 
+Q 2003 -63 1622 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-75" d="M 1550 -63 
+Q 1028 -63 742 248 
+Q 456 559 456 1125 
+L 456 3313 
+L 1119 3313 
+L 1119 1125 
+Q 1119 841 1281 686 
+Q 1444 531 1738 531 
+Q 2100 531 2284 761 
+Q 2469 991 2469 1531 
+L 2638 638 
+L 2419 638 
+Q 2341 300 2112 118 
+Q 1884 -63 1550 -63 
+z
+M 2525 -31 
+L 2469 763 
+L 2469 1344 
+L 3131 1344 
+L 3131 600 
+L 3588 531 
+L 3588 0 
+L 2525 -31 
+z
+M 2469 938 
+L 2469 3313 
+L 3131 3313 
+L 3131 1125 
+L 2469 938 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-64" d="M 1622 -63 
+Q 972 -63 636 365 
+Q 300 794 300 1625 
+Q 300 2488 636 2931 
+Q 972 3375 1622 3375 
+Q 1994 3375 2226 3200 
+Q 2459 3025 2500 2713 
+L 2756 2713 
+L 2563 1769 
+Q 2563 2281 2361 2547 
+Q 2159 2813 1769 2813 
+Q 1369 2813 1162 2513 
+Q 956 2213 956 1625 
+Q 956 1069 1162 784 
+Q 1369 500 1769 500 
+Q 2159 500 2361 765 
+Q 2563 1031 2563 1544 
+L 2788 600 
+L 2500 600 
+Q 2469 288 2236 112 
+Q 2003 -63 1622 -63 
+z
+M 2631 -31 
+L 2563 619 
+L 2563 4688 
+L 3225 4688 
+L 3225 0 
+L 2631 -31 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1eef" d="M 2628 2797 
+L 2472 3313 
+L 2597 3344 
+Q 2888 3416 3019 3619 
+Q 3150 3822 3150 4197 
+L 3838 4197 
+Q 3838 3622 3580 3297 
+Q 3322 2972 2753 2828 
+L 2628 2797 
+z
+M 1550 -63 
+Q 1028 -63 742 248 
+Q 456 559 456 1125 
+L 456 3313 
+L 1119 3313 
+L 1119 1125 
+Q 1119 841 1281 686 
+Q 1444 531 1738 531 
+Q 2100 531 2284 761 
+Q 2469 991 2469 1531 
+L 2638 638 
+L 2419 638 
+Q 2341 300 2112 118 
+Q 1884 -63 1550 -63 
+z
+M 2525 -31 
+L 2469 763 
+L 2469 1344 
+L 3131 1344 
+L 3131 600 
+L 3588 531 
+L 3588 0 
+L 2525 -31 
+z
+M 2469 938 
+L 2469 3313 
+L 3131 3313 
+L 3131 1125 
+L 2469 938 
+z
+M 718 3925 
+L 718 4050 
+Q 718 4831 1374 4831 
+Q 1499 4831 1608 4792 
+Q 1718 4753 1837 4694 
+Q 1993 4616 2104 4567 
+Q 2215 4519 2293 4519 
+Q 2462 4519 2462 4719 
+L 2462 5000 
+L 2999 5000 
+L 2999 4750 
+Q 2999 4375 2852 4187 
+Q 2706 4000 2412 4000 
+Q 2324 4000 2196 4037 
+Q 2068 4075 1902 4156 
+Q 1799 4209 1696 4261 
+Q 1593 4313 1493 4313 
+Q 1377 4313 1319 4256 
+Q 1262 4200 1262 4081 
+L 1262 3925 
+L 718 3925 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-6c" d="M 2369 -63 
+Q 1794 -63 1537 250 
+Q 1281 563 1281 1250 
+L 1281 4688 
+L 1944 4688 
+L 1944 1281 
+Q 1944 1019 1994 853 
+Q 2044 688 2189 609 
+Q 2334 531 2619 531 
+Q 2878 531 3281 650 
+L 3356 69 
+Q 3103 0 2870 -31 
+Q 2638 -63 2369 -63 
+z
+M 306 4144 
+L 306 4688 
+L 1338 4688 
+L 1338 4144 
+L 306 4144 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-69" d="M 1763 0 
+L 1763 3125 
+L 2425 3125 
+L 2425 0 
+L 1763 0 
+z
+M 500 0 
+L 500 544 
+L 1825 544 
+L 1825 0 
+L 500 0 
+z
+M 2363 0 
+L 2363 544 
+L 3444 544 
+L 3444 0 
+L 2363 0 
+z
+M 688 2769 
+L 688 3313 
+L 2425 3313 
+L 2425 2769 
+L 688 2769 
+z
+M 2072 3838 
+Q 1881 3838 1745 3973 
+Q 1609 4109 1609 4300 
+Q 1609 4494 1745 4628 
+Q 1881 4763 2072 4763 
+Q 2266 4763 2400 4628 
+Q 2534 4494 2534 4300 
+Q 2534 4109 2400 3973 
+Q 2266 3838 2072 3838 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1ec7" d="M 2194 -63 
+Q 1347 -63 886 382 
+Q 425 828 425 1663 
+Q 425 2475 815 2925 
+Q 1206 3375 1919 3375 
+Q 2591 3375 2958 2969 
+Q 3325 2563 3325 1788 
+Q 3325 1559 3306 1363 
+L 981 1363 
+L 981 1869 
+L 2725 1869 
+Q 2725 2316 2512 2555 
+Q 2300 2794 1925 2794 
+Q 1503 2794 1270 2506 
+Q 1038 2219 1038 1694 
+Q 1038 1119 1358 819 
+Q 1678 519 2269 519 
+Q 2475 519 2675 542 
+Q 2875 566 3081 606 
+L 3163 25 
+Q 2869 -31 2625 -47 
+Q 2381 -63 2194 -63 
+z
+M 1971 -1313 
+Q 1799 -1313 1675 -1189 
+Q 1552 -1066 1552 -894 
+Q 1552 -719 1675 -597 
+Q 1799 -475 1971 -475 
+Q 2146 -475 2268 -597 
+Q 2390 -719 2390 -894 
+Q 2390 -1066 2268 -1189 
+Q 2146 -1313 1971 -1313 
+z
+M 888 3900 
+L 1638 5088 
+L 2176 5088 
+L 2926 3900 
+L 2263 3900 
+L 1876 4669 
+L 1938 4669 
+L 1551 3900 
+L 888 3900 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-2e" d="M 1875 -63 
+Q 1684 -63 1548 73 
+Q 1413 209 1413 400 
+Q 1413 594 1548 728 
+Q 1684 863 1875 863 
+Q 2069 863 2203 728 
+Q 2338 594 2338 400 
+Q 2338 209 2203 73 
+Q 2069 -63 1875 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-4d" d="M 1769 1813 
+L 1863 2531 
+L 1900 2531 
+L 2406 4438 
+L 2850 4438 
+L 2850 3650 
+L 2669 3650 
+L 2163 1813 
+L 1769 1813 
+z
+M 400 0 
+L 400 4438 
+L 1000 4438 
+L 1000 0 
+L 400 0 
+z
+M 1588 1813 
+L 1081 3650 
+L 900 3650 
+L 900 4438 
+L 1344 4438 
+L 1850 2531 
+L 1875 2531 
+L 1938 1813 
+L 1588 1813 
+z
+M 2750 0 
+L 2750 4438 
+L 3350 4438 
+L 3350 0 
+L 2750 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-77" d="M 2250 0 
+L 1863 2631 
+L 1813 2631 
+L 1541 3313 
+L 2147 3313 
+L 2538 500 
+L 2594 500 
+L 2875 3313 
+L 3531 3313 
+L 3063 0 
+L 2250 0 
+z
+M 594 0 
+L 219 3313 
+L 844 3313 
+L 1094 500 
+L 1150 500 
+L 1541 3313 
+L 2147 3313 
+L 1869 2631 
+L 1825 2631 
+L 1438 0 
+L 594 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-72" d="M 1650 1425 
+L 1456 2463 
+L 1713 2463 
+Q 1769 3375 2625 3375 
+Q 3138 3375 3369 3081 
+Q 3600 2788 3600 2131 
+L 2944 2131 
+Q 2944 2494 2836 2653 
+Q 2728 2813 2488 2813 
+Q 2066 2813 1858 2452 
+Q 1650 2091 1650 1425 
+z
+M 250 0 
+L 250 544 
+L 2463 544 
+L 2463 0 
+L 250 0 
+z
+M 988 0 
+L 988 3313 
+L 1525 3313 
+L 1650 2363 
+L 1650 0 
+L 988 0 
+z
+M 375 2769 
+L 375 3313 
+L 1481 3313 
+L 1544 2769 
+L 375 2769 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-68" d="M 2563 0 
+L 2563 2156 
+Q 2563 2472 2406 2642 
+Q 2250 2813 1969 2813 
+Q 1188 2813 1188 1863 
+L 994 2713 
+L 1250 2713 
+Q 1278 3047 1493 3211 
+Q 1709 3375 2125 3375 
+Q 2650 3375 2937 3056 
+Q 3225 2738 3225 2156 
+L 3225 0 
+L 2563 0 
+z
+M 525 0 
+L 525 4688 
+L 1188 4688 
+L 1188 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1ea5" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+M 792 3900 
+L 1542 5088 
+L 2080 5088 
+L 2830 3900 
+L 2167 3900 
+L 1780 4669 
+L 1842 4669 
+L 1455 3900 
+L 792 3900 
+z
+M 2612 4988 
+L 3143 6176 
+L 3806 6176 
+L 3212 4988 
+L 2612 4988 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-6f" d="M 1875 -63 
+Q 1188 -63 806 387 
+Q 425 838 425 1656 
+Q 425 2478 806 2926 
+Q 1188 3375 1875 3375 
+Q 2566 3375 2945 2926 
+Q 3325 2478 3325 1656 
+Q 3325 838 2945 387 
+Q 2566 -63 1875 -63 
+z
+M 1875 531 
+Q 2241 531 2439 825 
+Q 2638 1119 2638 1656 
+Q 2638 2197 2439 2489 
+Q 2241 2781 1875 2781 
+Q 1509 2781 1311 2489 
+Q 1113 2197 1113 1656 
+Q 1113 1119 1311 825 
+Q 1509 531 1875 531 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-74" d="M 2475 -63 
+Q 1722 -63 1386 250 
+Q 1050 563 1050 1250 
+L 1050 1813 
+L 1713 1813 
+L 1713 1281 
+Q 1713 888 1905 709 
+Q 2097 531 2538 531 
+Q 2694 531 2869 548 
+Q 3044 566 3269 594 
+L 3344 13 
+Q 3125 -25 2917 -44 
+Q 2709 -63 2475 -63 
+z
+M 1050 1563 
+L 1050 4313 
+L 1713 4313 
+L 1713 1563 
+L 1050 1563 
+z
+M 219 2769 
+L 219 3313 
+L 3219 3313 
+L 3219 2769 
+L 219 2769 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-52" d="M 1019 1688 
+L 1019 2281 
+L 1963 2281 
+Q 2334 2281 2542 2478 
+Q 2750 2675 2750 3031 
+Q 2750 3422 2542 3633 
+Q 2334 3844 1963 3844 
+L 1031 3844 
+L 956 4438 
+L 1963 4438 
+Q 2653 4438 3029 4088 
+Q 3406 3738 3406 3094 
+Q 3406 2425 3029 2056 
+Q 2653 1688 1963 1688 
+L 1019 1688 
+z
+M 438 0 
+L 438 4438 
+L 1063 4438 
+L 1063 0 
+L 438 0 
+z
+M 2819 0 
+L 1825 2088 
+L 2513 2088 
+L 3569 0 
+L 2819 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-5f" d="M 313 -550 
+L 313 0 
+L 3438 0 
+L 3438 -550 
+L 313 -550 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-43" d="M 2338 -63 
+Q 269 -63 269 2225 
+Q 269 3309 791 3904 
+Q 1313 4500 2263 4500 
+Q 2722 4500 3062 4354 
+Q 3403 4209 3559 3941 
+L 3097 3481 
+Q 2956 3694 2739 3809 
+Q 2522 3925 2269 3925 
+Q 1666 3925 1302 3490 
+Q 938 3056 938 2256 
+Q 938 513 2444 513 
+Q 2897 513 3338 700 
+L 3481 150 
+Q 2938 -63 2338 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-41" d="M 141 0 
+L 1422 4438 
+L 2328 4438 
+L 3609 0 
+L 2953 0 
+L 1903 3900 
+L 1847 3900 
+L 797 0 
+L 141 0 
+z
+M 734 1081 
+L 734 1675 
+L 2984 1675 
+L 2984 1081 
+L 734 1081 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-54"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6d" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2f" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4c" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1eef" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1ec7" transform="translate(1933.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(1992.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(2050.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2109.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4d" transform="translate(2167.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(2226.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(2285.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-77" transform="translate(2343.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(2402.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(2460.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(2519.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2578.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-68" transform="translate(2636.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(2695.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(2753.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2812.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(2871.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(2929.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1ea5" transform="translate(2988.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(3046.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(3105.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(3164.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(3222.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(3281.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(3339.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(3398.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(3457.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(3515.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(3574.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(3632.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(3691.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(3750 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(3808.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(3867.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(3925.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(3984.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(4042.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(4101.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(4160.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(4218.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(4277.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(4335.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(4394.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(4453.125 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- Tầng 1 · Type -->
+    <g style="fill: #a1aca4" transform="translate(28 93.06625) scale(0.105 -0.105)">
+     <defs>
+      <path id="CascadiaMono-Roman-1ea7" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+M 792 3900 
+L 1542 5088 
+L 2080 5088 
+L 2830 3900 
+L 2167 3900 
+L 1780 4669 
+L 1842 4669 
+L 1455 3900 
+L 792 3900 
+z
+M 2690 4988 
+L 2096 6176 
+L 2759 6176 
+L 3290 4988 
+L 2690 4988 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-31" d="M 1656 0 
+L 1656 4438 
+L 2281 4438 
+L 2281 0 
+L 1656 0 
+z
+M 531 0 
+L 531 594 
+L 1719 594 
+L 1719 0 
+L 531 0 
+z
+M 2219 0 
+L 2219 594 
+L 3288 594 
+L 3288 0 
+L 2219 0 
+z
+M 594 3431 
+L 594 4063 
+L 1656 4438 
+L 1656 3794 
+L 594 3431 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-b7" d="M 1875 1729 
+Q 1684 1729 1548 1865 
+Q 1413 2001 1413 2192 
+Q 1413 2386 1548 2520 
+Q 1684 2655 1875 2655 
+Q 2069 2655 2203 2520 
+Q 2338 2386 2338 2192 
+Q 2338 2001 2203 1865 
+Q 2069 1729 1875 1729 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-54"/>
+     <use xlink:href="#CascadiaMono-Roman-1ea7" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-31" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-b7" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(703.125 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- .entries[i] -->
+    <g style="fill: #7ed69a" transform="translate(28 109.6625) scale(0.1 -0.1)">
+     <defs>
+      <path id="CascadiaMono-Roman-73" d="M 1619 -63 
+Q 1244 -63 976 -41 
+Q 709 -19 488 31 
+L 563 631 
+Q 891 581 1142 556 
+Q 1394 531 1619 531 
+Q 2122 531 2348 629 
+Q 2575 728 2575 944 
+Q 2575 1094 2495 1167 
+Q 2416 1241 2250 1281 
+L 1488 1475 
+Q 997 1600 767 1784 
+Q 538 1969 538 2344 
+Q 538 2888 955 3131 
+Q 1372 3375 2300 3375 
+Q 2541 3375 2748 3361 
+Q 2956 3347 3175 3313 
+L 3106 2738 
+Q 2853 2763 2659 2772 
+Q 2466 2781 2281 2781 
+Q 1725 2781 1475 2686 
+Q 1225 2591 1225 2375 
+Q 1225 2231 1328 2167 
+Q 1431 2103 1644 2050 
+L 2256 1900 
+Q 2778 1775 3020 1565 
+Q 3263 1356 3263 956 
+Q 3263 422 2872 179 
+Q 2481 -63 1619 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-5b" d="M 1163 -669 
+L 1163 5106 
+L 1788 5106 
+L 1788 -669 
+L 1163 -669 
+z
+M 1725 -669 
+L 1725 -75 
+L 3119 -75 
+L 3119 -669 
+L 1725 -669 
+z
+M 1725 4513 
+L 1725 5106 
+L 3119 5106 
+L 3119 4513 
+L 1725 4513 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-5d" d="M 1925 -669 
+L 1925 5106 
+L 2588 5106 
+L 2588 -669 
+L 1925 -669 
+z
+M 631 -669 
+L 631 -75 
+L 1988 -75 
+L 1988 -669 
+L 631 -669 
+z
+M 631 4513 
+L 631 5106 
+L 1988 5106 
+L 1988 4513 
+L 631 4513 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-2e"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5b" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5d" transform="translate(585.9375 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- Tầng 2 · Name/ID -->
+    <g style="fill: #a1aca4" transform="translate(250 93.06625) scale(0.105 -0.105)">
+     <defs>
+      <path id="CascadiaMono-Roman-32" d="M 475 0 
+L 475 700 
+Q 1503 1269 2011 1887 
+Q 2519 2506 2519 3163 
+Q 2519 3544 2331 3734 
+Q 2144 3925 1763 3925 
+Q 1509 3925 1234 3778 
+Q 959 3631 763 3388 
+L 331 3816 
+Q 547 4125 944 4312 
+Q 1341 4500 1775 4500 
+Q 2478 4500 2826 4167 
+Q 3175 3834 3175 3163 
+Q 3175 2488 2748 1867 
+Q 2322 1247 1450 675 
+L 1450 0 
+L 475 0 
+z
+M 663 0 
+L 663 581 
+L 3363 581 
+L 3363 0 
+L 663 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-54"/>
+     <use xlink:href="#CascadiaMono-Roman-1ea7" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-32" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-b7" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6d" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2f" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(878.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- .directory.entries[j] -->
+    <g style="fill: #7ed69a" transform="translate(250 109.989062) scale(0.1 -0.1)">
+     <defs>
+      <path id="CascadiaMono-Roman-63" d="M 2194 -63 
+Q 1347 -63 886 382 
+Q 425 828 425 1663 
+Q 425 2475 861 2925 
+Q 1297 3375 2106 3375 
+Q 2591 3375 2936 3195 
+Q 3281 3016 3428 2688 
+L 2919 2303 
+Q 2778 2531 2559 2656 
+Q 2341 2781 2081 2781 
+Q 1613 2781 1353 2498 
+Q 1094 2216 1094 1694 
+Q 1094 1128 1398 829 
+Q 1703 531 2269 531 
+Q 2500 531 2731 553 
+Q 2963 575 3181 613 
+L 3256 31 
+Q 3000 -25 2726 -44 
+Q 2453 -63 2194 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-6a" d="M 563 -1500 
+L 531 -913 
+L 1156 -856 
+Q 1659 -809 1886 -562 
+Q 2113 -316 2113 194 
+L 2113 1200 
+L 2775 1200 
+L 2775 294 
+Q 2775 -297 2600 -667 
+Q 2425 -1038 2053 -1227 
+Q 1681 -1416 1094 -1463 
+L 563 -1500 
+z
+M 825 2769 
+L 825 3313 
+L 2163 3313 
+L 2163 2769 
+L 825 2769 
+z
+M 2113 1094 
+L 2113 3313 
+L 2775 3313 
+L 2775 1094 
+L 2113 1094 
+z
+M 2375 3838 
+Q 2184 3838 2048 3973 
+Q 1913 4109 1913 4300 
+Q 1913 4494 2048 4628 
+Q 2184 4763 2375 4763 
+Q 2569 4763 2703 4628 
+Q 2838 4494 2838 4300 
+Q 2838 4109 2703 3973 
+Q 2569 3838 2375 3838 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-2e"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5b" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6a" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5d" transform="translate(1171.875 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- Tầng 3 · Language -->
+    <g style="fill: #a1aca4" transform="translate(460 93.06625) scale(0.105 -0.105)">
+     <defs>
+      <path id="CascadiaMono-Roman-33" d="M 1606 -63 
+Q 1263 -63 977 -22 
+Q 691 19 469 88 
+L 547 684 
+Q 738 631 977 572 
+Q 1216 513 1581 513 
+Q 2069 513 2337 706 
+Q 2606 900 2606 1250 
+Q 2606 1500 2451 1675 
+Q 2297 1850 2003 1940 
+Q 1709 2031 1288 2031 
+L 1188 2031 
+L 1113 2438 
+L 2069 2363 
+Q 2600 2322 2931 2017 
+Q 3263 1713 3263 1188 
+Q 3263 594 2830 265 
+Q 2397 -63 1606 -63 
+z
+M 1188 2031 
+L 1113 2438 
+Q 1606 2503 1914 2631 
+Q 2222 2759 2367 2942 
+Q 2513 3125 2513 3350 
+Q 2513 3622 2336 3773 
+Q 2159 3925 1831 3925 
+Q 1594 3925 1326 3806 
+Q 1059 3688 822 3450 
+L 391 3878 
+Q 678 4203 1056 4351 
+Q 1434 4500 1900 4500 
+Q 2506 4500 2837 4242 
+Q 3169 3984 3169 3506 
+Q 3169 3106 2912 2811 
+Q 2656 2516 2244 2406 
+L 2244 2031 
+L 1188 2031 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-54"/>
+     <use xlink:href="#CascadiaMono-Roman-1ea7" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-b7" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4c" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(937.5 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- .directory.entries[k] -->
+    <g style="fill: #7ed69a" transform="translate(460 109.989062) scale(0.1 -0.1)">
+     <defs>
+      <path id="CascadiaMono-Roman-6b" d="M 969 1256 
+L 969 1850 
+L 1344 1850 
+Q 1756 1850 2022 1992 
+Q 2288 2134 2439 2456 
+Q 2591 2778 2663 3313 
+L 3350 3313 
+Q 3219 2278 2761 1767 
+Q 2303 1256 1500 1256 
+L 969 1256 
+z
+M 500 0 
+L 500 4688 
+L 1163 4688 
+L 1163 0 
+L 500 0 
+z
+M 2744 0 
+L 1800 1613 
+L 2425 1869 
+L 3563 0 
+L 2744 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-2e"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5b" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6b" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5d" transform="translate(1171.875 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- Dữ liệu -->
+    <g style="fill: #a1aca4" transform="translate(650 92.071211) scale(0.105 -0.105)">
+     <use xlink:href="#CascadiaMono-Roman-44"/>
+     <use xlink:href="#CascadiaMono-Roman-1eef" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1ec7" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(351.5625 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- .data.struct -->
+    <g style="fill: #7ed69a" transform="translate(650 109.6625) scale(0.1 -0.1)">
+     <use xlink:href="#CascadiaMono-Roman-2e"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(644.53125 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- RT_ICON (3) -->
+    <g style="fill: #66716a" transform="translate(38 150.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-4f" d="M 1875 -63 
+Q 238 -63 238 2188 
+Q 238 4500 1875 4500 
+Q 3513 4500 3513 2188 
+Q 3513 -63 1875 -63 
+z
+M 1875 513 
+Q 2856 513 2856 2188 
+Q 2856 3925 1875 3925 
+Q 894 3925 894 2188 
+Q 894 513 1875 513 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-28" d="M 2969 -625 
+Q 1953 -625 1392 123 
+Q 831 872 831 2238 
+Q 831 3584 1392 4323 
+Q 1953 5063 2969 5063 
+L 3119 5063 
+L 3119 4500 
+L 3031 4500 
+Q 2291 4500 1889 3906 
+Q 1488 3313 1488 2238 
+Q 1488 1144 1889 540 
+Q 2291 -63 3031 -63 
+L 3119 -63 
+L 3119 -625 
+L 2969 -625 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-29" d="M 631 -625 
+L 631 -63 
+L 719 -63 
+Q 1459 -63 1861 540 
+Q 2263 1144 2263 2238 
+Q 2263 3313 1861 3906 
+Q 1459 4500 719 4500 
+L 631 4500 
+L 631 5063 
+L 781 5063 
+Q 1800 5063 2359 4323 
+Q 2919 3584 2919 2238 
+Q 2919 872 2359 123 
+Q 1800 -625 781 -625 
+L 631 -625 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-52"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(585.9375 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- RT_STRING (6) -->
+    <g style="fill: #66716a" transform="translate(38 184.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-53" d="M 1722 -63 
+Q 1344 -63 1014 -2 
+Q 684 59 403 181 
+L 484 813 
+Q 828 666 1148 589 
+Q 1469 513 1772 513 
+Q 2209 513 2421 666 
+Q 2634 819 2634 1131 
+Q 2634 1528 2228 1713 
+L 1459 2063 
+Q 1006 2269 764 2559 
+Q 522 2850 522 3281 
+Q 522 3863 872 4181 
+Q 1222 4500 1863 4500 
+Q 2309 4500 2653 4369 
+Q 2997 4238 3316 3941 
+L 2878 3497 
+Q 2603 3722 2364 3823 
+Q 2125 3925 1866 3925 
+Q 1544 3925 1367 3770 
+Q 1191 3616 1191 3313 
+Q 1191 3097 1306 2961 
+Q 1422 2825 1647 2719 
+L 2297 2413 
+Q 2791 2181 3047 1890 
+Q 3303 1600 3303 1144 
+Q 3303 541 2911 239 
+Q 2519 -63 1722 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-47" d="M 2194 -63 
+Q 1200 -63 703 509 
+Q 206 1081 206 2225 
+Q 206 3309 722 3904 
+Q 1238 4500 2169 4500 
+Q 2634 4500 2984 4354 
+Q 3334 4209 3500 3944 
+L 3034 3481 
+Q 2891 3694 2673 3809 
+Q 2456 3925 2206 3925 
+Q 1575 3925 1225 3489 
+Q 875 3053 875 2256 
+Q 875 1384 1225 948 
+Q 1575 513 2269 513 
+Q 2566 513 2792 570 
+Q 3019 628 3163 669 
+L 3406 125 
+Q 3275 84 2945 10 
+Q 2616 -63 2194 -63 
+z
+M 2813 125 
+L 2813 2219 
+L 3406 2219 
+L 3406 125 
+L 2813 125 
+z
+M 1906 1625 
+L 1906 2219 
+L 3388 2219 
+L 3388 1625 
+L 1906 1625 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-36" d="M 1900 -63 
+Q 1128 -63 764 321 
+Q 400 706 400 1519 
+L 919 2088 
+L 1150 2088 
+Q 1244 2434 1523 2623 
+Q 1803 2813 2206 2813 
+Q 2788 2813 3103 2453 
+Q 3419 2094 3419 1438 
+Q 3419 731 3017 334 
+Q 2616 -63 1900 -63 
+z
+M 1922 513 
+Q 2319 513 2541 758 
+Q 2763 1003 2763 1438 
+Q 2763 1822 2558 2030 
+Q 2353 2238 1972 2238 
+Q 1538 2238 1303 2013 
+Q 1069 1788 1069 1375 
+Q 1069 969 1294 741 
+Q 1519 513 1922 513 
+z
+M 400 1519 
+L 400 1794 
+Q 400 3066 1045 3728 
+Q 1691 4391 3013 4456 
+L 3075 3863 
+Q 1094 3778 1094 2081 
+L 1094 1725 
+L 400 1519 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-52"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-47" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-36" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(703.125 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- RT_RCDATA (10) -->
+    <g style="fill: #f2a7a0" transform="translate(38 252.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-30" d="M 1875 -63 
+Q 363 -63 363 2188 
+Q 363 4500 1875 4500 
+Q 3388 4500 3388 2188 
+Q 3388 -63 1875 -63 
+z
+M 1875 1719 
+Q 1666 1719 1536 1848 
+Q 1406 1978 1406 2188 
+Q 1406 2400 1536 2528 
+Q 1666 2656 1875 2656 
+Q 2088 2656 2216 2528 
+Q 2344 2400 2344 2188 
+Q 2344 1978 2216 1848 
+Q 2088 1719 1875 1719 
+z
+M 1875 513 
+Q 2719 513 2719 2188 
+Q 2719 3925 1875 3925 
+Q 1031 3925 1031 2188 
+Q 1031 513 1875 513 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-52"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-31" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(761.71875 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- RT_VERSION (16) -->
+    <g style="fill: #e4ece6" transform="translate(38 334.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-56" d="M 1391 0 
+L 141 4438 
+L 809 4438 
+L 1847 531 
+L 1903 531 
+L 2941 4438 
+L 3609 4438 
+L 2359 0 
+L 1391 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-45" d="M 500 0 
+L 500 4438 
+L 1125 4438 
+L 1125 0 
+L 500 0 
+z
+M 500 0 
+L 500 594 
+L 3438 594 
+L 3438 0 
+L 500 0 
+z
+M 500 1925 
+L 500 2519 
+L 2875 2519 
+L 2875 1925 
+L 500 1925 
+z
+M 500 3844 
+L 500 4438 
+L 3438 4438 
+L 3438 3844 
+L 500 3844 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-52"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-56" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-31" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-36" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(820.3125 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- RT_MANIFEST (24) -->
+    <g style="fill: #66716a" transform="translate(38 368.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-46" d="M 563 0 
+L 563 4438 
+L 1188 4438 
+L 1188 0 
+L 563 0 
+z
+M 563 1738 
+L 563 2331 
+L 2938 2331 
+L 2938 1738 
+L 563 1738 
+z
+M 563 3844 
+L 563 4438 
+L 3500 4438 
+L 3500 3844 
+L 563 3844 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-34" d="M 231 994 
+L 856 4188 
+L 1500 4188 
+L 869 994 
+L 231 994 
+z
+M 231 994 
+L 669 1575 
+L 2513 1575 
+L 2513 994 
+L 231 994 
+z
+M 3019 994 
+L 3019 1575 
+L 3500 1575 
+L 3500 994 
+L 3019 994 
+z
+M 2450 0 
+L 2450 4438 
+L 3081 4438 
+L 3081 0 
+L 2450 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-52"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4d" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-46" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-32" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-34" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(878.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- 101 -->
+    <g style="fill: #e4ece6" transform="translate(260 230.02875) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-31"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-31" transform="translate(117.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- "PAYLOAD" -->
+    <g style="fill: #f2a7a0" transform="translate(260 274.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-22" d="M 951 2438 
+L 889 4438 
+L 1614 4438 
+L 1551 2438 
+L 951 2438 
+z
+M 2215 2438 
+L 2153 4438 
+L 2878 4438 
+L 2815 2438 
+L 2215 2438 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-50" d="M 1050 1375 
+L 1050 1969 
+L 1806 1969 
+Q 2319 1969 2581 2223 
+Q 2844 2478 2844 2969 
+Q 2844 3400 2581 3622 
+Q 2319 3844 1806 3844 
+L 1063 3844 
+L 1063 4438 
+L 1806 4438 
+Q 2641 4438 3070 4066 
+Q 3500 3694 3500 2969 
+Q 3500 2184 3070 1779 
+Q 2641 1375 1806 1375 
+L 1050 1375 
+z
+M 500 0 
+L 500 4438 
+L 1125 4438 
+L 1125 0 
+L 500 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-59" d="M 1609 1481 
+L 78 4438 
+L 766 4438 
+L 1847 2219 
+L 1903 2219 
+L 2984 4438 
+L 3672 4438 
+L 2141 1481 
+L 1609 1481 
+z
+M 1563 0 
+L 1563 2188 
+L 2188 2188 
+L 2188 0 
+L 1563 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-22"/>
+     <use xlink:href="#CascadiaMono-Roman-50" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-59" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4c" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-22" transform="translate(468.75 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- 1 -->
+    <g style="fill: #e4ece6" transform="translate(260 334.02875) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-31"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- 1033 -->
+    <g style="fill: #e4ece6" transform="translate(470 230.02875) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-31"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(175.78125 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- 1033  en-US -->
+    <g style="fill: #f2a7a0" transform="translate(470 274.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-2d" d="M 313 1925 
+L 313 2506 
+L 3438 2506 
+L 3438 1925 
+L 313 1925 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-55" d="M 1863 -63 
+Q 438 -63 438 1425 
+L 438 4438 
+L 1063 4438 
+L 1063 1425 
+Q 1063 981 1258 756 
+Q 1453 531 1875 531 
+Q 2688 531 2688 1425 
+L 2688 4438 
+L 3313 4438 
+L 3313 1425 
+Q 3313 681 2944 309 
+Q 2575 -63 1863 -63 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-31"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2d" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-55" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(585.9375 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- 1033 -->
+    <g style="fill: #e4ece6" transform="translate(470 334.02875) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-31"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(175.78125 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- OffsetToData = 0x5A2C0 -->
+    <g style="fill: #e4ece6" transform="translate(662 258.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-66" d="M 1256 0 
+L 1256 3031 
+Q 1256 4750 2825 4750 
+Q 3181 4750 3513 4688 
+L 3444 4113 
+Q 3247 4138 3097 4147 
+Q 2947 4156 2806 4156 
+Q 1919 4156 1919 3063 
+L 1919 0 
+L 1256 0 
+z
+M 213 2019 
+L 213 2563 
+L 3275 2563 
+L 3275 2019 
+L 213 2019 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-3d" d="M 313 2706 
+L 313 3288 
+L 3438 3288 
+L 3438 2706 
+L 313 2706 
+z
+M 313 1144 
+L 313 1725 
+L 3438 1725 
+L 3438 1144 
+L 313 1144 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-78" d="M 331 0 
+L 1650 1825 
+L 2669 3313 
+L 3419 3313 
+L 2050 1431 
+L 1081 0 
+L 331 0 
+z
+M 2669 0 
+L 1663 1431 
+L 331 3313 
+L 1081 3313 
+L 2100 1825 
+L 3419 0 
+L 2669 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-35" d="M 1919 -63 
+Q 1200 -63 806 279 
+Q 413 622 413 1244 
+L 1081 1244 
+Q 1081 897 1300 705 
+Q 1519 513 1925 513 
+Q 2325 513 2544 753 
+Q 2763 994 2763 1431 
+Q 2763 1859 2525 2095 
+Q 2288 2331 1850 2331 
+Q 1413 2331 1031 2125 
+L 1088 2656 
+Q 1334 2797 1578 2845 
+Q 1822 2894 2069 2894 
+Q 2713 2894 3066 2512 
+Q 3419 2131 3419 1431 
+Q 3419 956 3242 622 
+Q 3066 288 2731 112 
+Q 2397 -63 1919 -63 
+z
+M 681 2125 
+L 744 4438 
+L 1388 4438 
+L 1325 2513 
+L 1031 2125 
+L 681 2125 
+z
+M 1044 3856 
+L 988 4438 
+L 3138 4438 
+L 3138 3856 
+L 1044 3856 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-4f"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3d" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-78" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-35" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-32" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(1230.46875 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- Size         = 0x3E00 -->
+    <g style="fill: #e4ece6" transform="translate(662 278.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-7a" d="M 956 169 
+L 500 550 
+L 2719 3131 
+L 3175 2763 
+L 956 169 
+z
+M 500 0 
+L 500 550 
+L 3238 550 
+L 3238 0 
+L 500 0 
+z
+M 500 2763 
+L 500 3313 
+L 3175 3313 
+L 3175 2763 
+L 500 2763 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-53"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-7a" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3d" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-78" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-33" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-30" transform="translate(1171.875 0)"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- entropy 7.9 → payload mã hóa -->
+    <g style="fill: #f2a7a0" transform="translate(662 299.975) scale(0.1 -0.1)">
+     <defs>
+      <path id="CascadiaMono-Roman-37" d="M 1397 0 
+L 2922 4438 
+L 3606 4438 
+L 2081 0 
+L 1397 0 
+z
+M 350 2881 
+L 350 4344 
+L 994 4344 
+L 994 2881 
+L 350 2881 
+z
+M 350 3844 
+L 350 4438 
+L 3606 4438 
+L 3163 3844 
+L 350 3844 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-39" d="M 1575 1581 
+Q 994 1581 678 1940 
+Q 363 2300 363 2956 
+Q 363 3666 764 4061 
+Q 1166 4456 1881 4456 
+Q 2653 4456 3017 4072 
+Q 3381 3688 3381 2875 
+L 2863 2306 
+L 2631 2306 
+Q 2538 1959 2258 1770 
+Q 1978 1581 1575 1581 
+z
+M 769 -63 
+L 706 531 
+Q 2688 616 2688 2313 
+L 2688 2669 
+L 3381 2875 
+L 3381 2600 
+Q 3381 1331 2736 667 
+Q 2091 3 769 -63 
+z
+M 1809 2156 
+Q 2244 2156 2478 2381 
+Q 2713 2606 2713 3019 
+Q 2713 3425 2488 3653 
+Q 2263 3881 1859 3881 
+Q 1463 3881 1241 3637 
+Q 1019 3394 1019 2956 
+Q 1019 2572 1223 2364 
+Q 1428 2156 1809 2156 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-e3" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+M 718 3925 
+L 718 4050 
+Q 718 4831 1374 4831 
+Q 1499 4831 1608 4792 
+Q 1718 4753 1837 4694 
+Q 1993 4616 2104 4567 
+Q 2215 4519 2293 4519 
+Q 2462 4519 2462 4719 
+L 2462 5000 
+L 2999 5000 
+L 2999 4750 
+Q 2999 4375 2852 4187 
+Q 2706 4000 2412 4000 
+Q 2324 4000 2196 4037 
+Q 2068 4075 1902 4156 
+Q 1799 4209 1696 4261 
+Q 1593 4313 1493 4313 
+Q 1377 4313 1319 4256 
+Q 1262 4200 1262 4081 
+L 1262 3925 
+L 718 3925 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-f3" d="M 1875 -63 
+Q 1188 -63 806 387 
+Q 425 838 425 1656 
+Q 425 2478 806 2926 
+Q 1188 3375 1875 3375 
+Q 2566 3375 2945 2926 
+Q 3325 2478 3325 1656 
+Q 3325 838 2945 387 
+Q 2566 -63 1875 -63 
+z
+M 1875 531 
+Q 2241 531 2439 825 
+Q 2638 1119 2638 1656 
+Q 2638 2197 2439 2489 
+Q 2241 2781 1875 2781 
+Q 1509 2781 1311 2489 
+Q 1113 2197 1113 1656 
+Q 1113 1119 1311 825 
+Q 1509 531 1875 531 
+z
+M 1556 3900 
+L 2087 5088 
+L 2750 5088 
+L 2156 3900 
+L 1556 3900 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-65"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-37" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-39" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6d" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-e3" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-68" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-f3" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1582.03125 0)"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <!-- ! OffsetToData là RVA, -->
+    <g style="fill: #e9c98b" transform="translate(650 334.112227) scale(0.105 -0.105)">
+     <defs>
+      <path id="CascadiaMono-Roman-21" d="M 1569 1425 
+L 1550 4469 
+L 2200 4469 
+L 2169 1425 
+L 1569 1425 
+z
+M 1875 -63 
+Q 1684 -63 1548 73 
+Q 1413 209 1413 400 
+Q 1413 594 1548 728 
+Q 1684 863 1875 863 
+Q 2069 863 2203 728 
+Q 2338 594 2338 400 
+Q 2338 209 2203 73 
+Q 2069 -63 1875 -63 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-e0" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+M 1578 3900 
+L 984 5088 
+L 1647 5088 
+L 2178 3900 
+L 1578 3900 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-2c" d="M 1288 -1363 
+L 1538 794 
+L 2263 794 
+L 1888 -1363 
+L 1288 -1363 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-21"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-e0" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-56" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2c" transform="translate(1230.46875 0)"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <!--   không phải file offset -->
+    <g style="fill: #e9c98b" transform="translate(650 352.337813) scale(0.105 -0.105)">
+     <defs>
+      <path id="CascadiaMono-Roman-f4" d="M 1875 -63 
+Q 1188 -63 806 387 
+Q 425 838 425 1656 
+Q 425 2478 806 2926 
+Q 1188 3375 1875 3375 
+Q 2566 3375 2945 2926 
+Q 3325 2478 3325 1656 
+Q 3325 838 2945 387 
+Q 2566 -63 1875 -63 
+z
+M 1875 531 
+Q 2241 531 2439 825 
+Q 2638 1119 2638 1656 
+Q 2638 2197 2439 2489 
+Q 2241 2781 1875 2781 
+Q 1509 2781 1311 2489 
+Q 1113 2197 1113 1656 
+Q 1113 1119 1311 825 
+Q 1509 531 1875 531 
+z
+M 856 3900 
+L 1606 5088 
+L 2144 5088 
+L 2894 3900 
+L 2231 3900 
+L 1844 4669 
+L 1906 4669 
+L 1519 3900 
+L 856 3900 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1ea3" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+M 1569 3900 
+L 1569 4013 
+Q 1569 4134 1619 4220 
+Q 1669 4306 1736 4372 
+Q 1803 4438 1853 4500 
+Q 1903 4563 1903 4641 
+Q 1903 4722 1850 4769 
+Q 1797 4816 1709 4816 
+L 1775 5288 
+Q 2069 5288 2245 5122 
+Q 2422 4956 2422 4684 
+Q 2422 4534 2365 4442 
+Q 2309 4350 2237 4279 
+Q 2166 4209 2109 4129 
+Q 2053 4050 2053 3928 
+L 2053 3900 
+L 1569 3900 
+z
+M 1322 4681 
+L 1113 5053 
+Q 1209 5159 1390 5223 
+Q 1572 5288 1775 5288 
+L 1709 4816 
+Q 1481 4816 1322 4681 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-20"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6b" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-68" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-f4" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-68" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1ea3" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1347.65625 0)"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <!-- for t in pe.DIRECTORY_ENTRY_RESOURCE.entries: -->
+    <g style="fill: #e4ece6" transform="translate(44 418.093203) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-3a" d="M 1875 2450 
+Q 1684 2450 1548 2586 
+Q 1413 2722 1413 2913 
+Q 1413 3106 1548 3240 
+Q 1684 3375 1875 3375 
+Q 2069 3375 2203 3240 
+Q 2338 3106 2338 2913 
+Q 2338 2722 2203 2586 
+Q 2069 2450 1875 2450 
+z
+M 1875 -63 
+Q 1684 -63 1548 73 
+Q 1413 209 1413 400 
+Q 1413 594 1548 728 
+Q 1684 863 1875 863 
+Q 2069 863 2203 728 
+Q 2338 594 2338 400 
+Q 2338 209 2203 73 
+Q 2069 -63 1875 -63 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-66"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-59" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-59" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-55" transform="translate(1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1933.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(1992.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(2050.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(2109.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(2167.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(2226.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(2285.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(2343.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(2402.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(2460.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(2519.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3a" transform="translate(2578.125 0)"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <!--     if t.id != pefile.RESOURCE_TYPE['RT_RCDATA']: continue -->
+    <g style="fill: #e4ece6" transform="translate(44 436.387969) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-27" d="M 1575 2438 
+L 1513 4438 
+L 2238 4438 
+L 2175 2438 
+L 1575 2438 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-20"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-21" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3d" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-55" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-59" transform="translate(1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-50" transform="translate(1933.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-45" transform="translate(1992.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5b" transform="translate(2050.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-27" transform="translate(2109.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(2167.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(2226.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(2285.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-52" transform="translate(2343.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-43" transform="translate(2402.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(2460.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(2519.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(2578.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-41" transform="translate(2636.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-27" transform="translate(2695.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5d" transform="translate(2753.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3a" transform="translate(2812.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2871.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(2929.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(2988.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(3046.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(3105.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(3164.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(3222.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(3281.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(3339.84375 0)"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <!--     for n in t.directory.entries: -->
+    <g style="fill: #e4ece6" transform="translate(44 454.093203) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-20"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3a" transform="translate(1875 0)"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <!--         for lang in n.directory.entries: -->
+    <g style="fill: #e4ece6" transform="translate(44 472.093203) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-20"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1933.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1992.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(2050.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(2109.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(2167.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(2226.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3a" transform="translate(2285.15625 0)"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!--             s = lang.data.struct -->
+    <g style="fill: #e4ece6" transform="translate(44 490.02875) scale(0.11 -0.11)">
+     <use xlink:href="#CascadiaMono-Roman-20"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3d" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1816.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <!--             blob = pe.get_data(s.OffsetToData, s.Size) -->
+    <g style="fill: #7ed69a" transform="translate(44 508.351016) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-62" d="M 1397 -63 
+Q 1172 -63 953 -45 
+Q 734 -28 509 0 
+L 766 606 
+Q 931 528 1131 514 
+Q 1331 500 1528 500 
+Q 2125 500 2451 859 
+Q 2778 1219 2778 1875 
+Q 2778 2325 2579 2569 
+Q 2381 2813 2016 2813 
+Q 1172 2813 1172 1863 
+L 978 2713 
+L 1234 2713 
+Q 1281 3375 2047 3375 
+Q 2709 3375 3071 2984 
+Q 3434 2594 3434 1875 
+Q 3434 953 2901 445 
+Q 2369 -63 1397 -63 
+z
+M 509 0 
+L 509 4688 
+L 1172 4688 
+L 1172 56 
+L 509 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-20"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-62" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-62" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-3d" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(1933.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(1992.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(2050.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(2109.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(2167.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(2226.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(2285.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(2343.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(2402.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(2460.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(2519.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(2578.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2c" transform="translate(2636.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2695.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(2753.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(2812.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(2871.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(2929.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-7a" transform="translate(2988.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(3046.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(3105.46875 0)"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!-- NHỚ -->
+    <g style="fill: #7ed69a" transform="translate(42 563.02875) scale(0.11 -0.11)">
+     <defs>
+      <path id="CascadiaMono-Roman-48" d="M 2688 0 
+L 2688 4438 
+L 3313 4438 
+L 3313 0 
+L 2688 0 
+z
+M 438 0 
+L 438 4438 
+L 1063 4438 
+L 1063 0 
+L 438 0 
+z
+M 569 1913 
+L 569 2506 
+L 3197 2506 
+L 3197 1913 
+L 569 1913 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1eda" d="M 1875 -63 
+Q 238 -63 238 2188 
+Q 238 4500 1875 4500 
+Q 3513 4500 3513 2188 
+Q 3513 -63 1875 -63 
+z
+M 1875 513 
+Q 2856 513 2856 2188 
+Q 2856 3925 1875 3925 
+Q 894 3925 894 2188 
+Q 894 513 1875 513 
+z
+M 2626 3766 
+L 2470 4281 
+L 2657 4313 
+Q 2979 4366 3138 4580 
+Q 3298 4794 3298 5166 
+L 3898 5166 
+Q 3898 4572 3627 4230 
+Q 3357 3888 2814 3797 
+L 2626 3766 
+z
+M 1463 4938 
+L 2150 5719 
+L 3032 5719 
+L 2188 4938 
+L 1463 4938 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-4e"/>
+     <use xlink:href="#CascadiaMono-Roman-48" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1eda" transform="translate(117.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <!-- Type → Name/ID → Language → data.struct. Đọc bằng pe.get_data(OffsetToData, Size), đừng seek file. -->
+    <g style="fill: #e4ece6" transform="translate(86 564.89375) scale(0.115 -0.115)">
+     <defs>
+      <path id="CascadiaMono-Roman-110" d="M 38 1913 
+L 38 2506 
+L 2034 2506 
+L 2034 1913 
+L 38 1913 
+z
+M 1019 0 
+L 1019 594 
+L 1513 594 
+Q 2197 594 2542 984 
+Q 2888 1375 2888 2156 
+Q 2888 3003 2542 3423 
+Q 2197 3844 1513 3844 
+L 1031 3844 
+L 956 4438 
+L 1513 4438 
+Q 3544 4438 3544 2156 
+Q 3544 0 1513 0 
+L 1019 0 
+z
+M 438 0 
+L 438 4438 
+L 1063 4438 
+L 1063 0 
+L 438 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1ecd" d="M 1875 -63 
+Q 1188 -63 806 387 
+Q 425 838 425 1656 
+Q 425 2478 806 2926 
+Q 1188 3375 1875 3375 
+Q 2566 3375 2945 2926 
+Q 3325 2478 3325 1656 
+Q 3325 838 2945 387 
+Q 2566 -63 1875 -63 
+z
+M 1875 531 
+Q 2241 531 2439 825 
+Q 2638 1119 2638 1656 
+Q 2638 2197 2439 2489 
+Q 2241 2781 1875 2781 
+Q 1509 2781 1311 2489 
+Q 1113 2197 1113 1656 
+Q 1113 1119 1311 825 
+Q 1509 531 1875 531 
+z
+M 1875 -1313 
+Q 1703 -1313 1579 -1189 
+Q 1456 -1066 1456 -894 
+Q 1456 -719 1579 -597 
+Q 1703 -475 1875 -475 
+Q 2050 -475 2172 -597 
+Q 2294 -719 2294 -894 
+Q 2294 -1066 2172 -1189 
+Q 2050 -1313 1875 -1313 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1eb1" d="M 2556 -31 
+L 2513 950 
+L 2425 1225 
+L 2425 2081 
+Q 2425 2413 2192 2567 
+Q 1959 2722 1500 2734 
+L 706 2756 
+L 769 3344 
+L 1438 3334 
+Q 2259 3322 2657 2980 
+Q 3056 2638 3056 1981 
+L 3056 600 
+L 3619 531 
+L 3619 0 
+L 2556 -31 
+z
+M 1388 -63 
+Q 869 -63 584 187 
+Q 300 438 300 894 
+Q 300 1419 692 1700 
+Q 1084 1981 1800 1981 
+Q 2097 1981 2330 1945 
+Q 2563 1909 2744 1838 
+L 2606 1388 
+Q 2397 1434 2197 1442 
+Q 1997 1450 1788 1450 
+Q 925 1450 925 925 
+Q 925 706 1073 587 
+Q 1222 469 1494 469 
+Q 1803 469 2011 575 
+Q 2219 681 2322 847 
+Q 2425 1013 2425 1188 
+L 2425 1550 
+L 2619 700 
+L 2356 700 
+L 2463 800 
+Q 2463 513 2330 320 
+Q 2197 128 1956 32 
+Q 1716 -63 1388 -63 
+z
+M 1811 3869 
+Q 1292 3869 1006 4131 
+Q 720 4394 720 4875 
+L 720 5009 
+L 1267 5009 
+L 1267 4875 
+Q 1267 4597 1408 4445 
+Q 1549 4294 1811 4294 
+Q 2074 4294 2214 4445 
+Q 2355 4597 2355 4875 
+L 2355 5009 
+L 2902 5009 
+L 2902 4875 
+Q 2902 4394 2617 4131 
+Q 2333 3869 1811 3869 
+z
+M 1578 5372 
+L 984 6560 
+L 1647 6560 
+L 2178 5372 
+L 1578 5372 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-111" d="M 1444 3806 
+L 1444 4350 
+L 3556 4350 
+L 3556 3806 
+L 1444 3806 
+z
+M 1622 -63 
+Q 972 -63 636 365 
+Q 300 794 300 1625 
+Q 300 2488 636 2931 
+Q 972 3375 1622 3375 
+Q 1994 3375 2226 3200 
+Q 2459 3025 2500 2713 
+L 2756 2713 
+L 2563 1769 
+Q 2563 2281 2361 2547 
+Q 2159 2813 1769 2813 
+Q 1369 2813 1162 2513 
+Q 956 2213 956 1625 
+Q 956 1069 1162 784 
+Q 1369 500 1769 500 
+Q 2159 500 2361 765 
+Q 2563 1031 2563 1544 
+L 2788 600 
+L 2500 600 
+Q 2469 288 2236 112 
+Q 2003 -63 1622 -63 
+z
+M 2631 -31 
+L 2563 619 
+L 2563 4688 
+L 3225 4688 
+L 3225 0 
+L 2631 -31 
+z
+" transform="scale(0.015625)"/>
+      <path id="CascadiaMono-Roman-1eeb" d="M 2628 2797 
+L 2472 3313 
+L 2597 3344 
+Q 2888 3416 3019 3619 
+Q 3150 3822 3150 4197 
+L 3838 4197 
+Q 3838 3622 3580 3297 
+Q 3322 2972 2753 2828 
+L 2628 2797 
+z
+M 1550 -63 
+Q 1028 -63 742 248 
+Q 456 559 456 1125 
+L 456 3313 
+L 1119 3313 
+L 1119 1125 
+Q 1119 841 1281 686 
+Q 1444 531 1738 531 
+Q 2100 531 2284 761 
+Q 2469 991 2469 1531 
+L 2638 638 
+L 2419 638 
+Q 2341 300 2112 118 
+Q 1884 -63 1550 -63 
+z
+M 2525 -31 
+L 2469 763 
+L 2469 1344 
+L 3131 1344 
+L 3131 600 
+L 3588 531 
+L 3588 0 
+L 2525 -31 
+z
+M 2469 938 
+L 2469 3313 
+L 3131 3313 
+L 3131 1125 
+L 2469 938 
+z
+M 1578 3900 
+L 984 5088 
+L 1647 5088 
+L 2178 3900 
+L 1578 3900 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#CascadiaMono-Roman-54"/>
+     <use xlink:href="#CascadiaMono-Roman-79" transform="translate(58.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(117.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(175.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(234.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(292.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(351.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4e" transform="translate(410.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(468.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6d" transform="translate(527.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(585.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2f" transform="translate(644.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-49" transform="translate(703.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(761.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(820.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(878.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(937.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4c" transform="translate(996.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1054.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(1113.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(1171.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(1230.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1289.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(1347.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(1406.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1464.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2192" transform="translate(1523.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(1582.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(1640.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1699.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1757.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(1816.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(1933.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(1992.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-72" transform="translate(2050.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-75" transform="translate(2109.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(2167.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(2226.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(2285.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2343.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-110" transform="translate(2402.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1ecd" transform="translate(2460.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-63" transform="translate(2519.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2578.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-62" transform="translate(2636.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1eb1" transform="translate(2695.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(2753.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(2812.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(2871.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-70" transform="translate(2929.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(2988.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(3046.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(3105.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(3164.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(3222.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-5f" transform="translate(3281.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-64" transform="translate(3339.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(3398.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(3457.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(3515.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-28" transform="translate(3574.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-4f" transform="translate(3632.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(3691.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(3750 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(3808.59375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(3867.1875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(3925.78125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-54" transform="translate(3984.375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6f" transform="translate(4042.96875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-44" transform="translate(4101.5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(4160.15625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-74" transform="translate(4218.75 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-61" transform="translate(4277.34375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2c" transform="translate(4335.9375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(4394.53125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-53" transform="translate(4453.125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(4511.71875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-7a" transform="translate(4570.3125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(4628.90625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-29" transform="translate(4687.5 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2c" transform="translate(4746.09375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(4804.6875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-111" transform="translate(4863.28125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-1eeb" transform="translate(4921.875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6e" transform="translate(4980.46875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-67" transform="translate(5039.0625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(5097.65625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-73" transform="translate(5156.25 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(5214.84375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(5273.4375 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6b" transform="translate(5332.03125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-20" transform="translate(5390.625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-66" transform="translate(5449.21875 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-69" transform="translate(5507.8125 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-6c" transform="translate(5566.40625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-65" transform="translate(5625 0)"/>
+     <use xlink:href="#CascadiaMono-Roman-2e" transform="translate(5683.59375 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd5f0b7b6d6">
+   <rect x="0" y="0" width="900" height="590"/>
+  </clipPath>
+ </defs>
+</svg>

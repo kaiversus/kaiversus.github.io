@@ -204,6 +204,45 @@
       if (t.closest('.pe-lab, [markdown="0"], .table-wrap')) return;
       var w = document.createElement('div'); w.className = 'table-wrap'; t.parentNode.insertBefore(w, t); w.appendChild(t);
     });
+    $$('img', prose).forEach(function (img) {
+      if (img.closest('.pe-lab, [markdown="0"], a')) return;
+      img.classList.add('zoomable');
+      img.tabIndex = 0;
+      img.addEventListener('click', function () { openZoom(img); });
+      img.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); openZoom(img); } });
+    });
+  }
+
+  /* ════════════ PHÓNG TO ẢNH ════════════ */
+  var zoom = null, zoomFrom = null;
+  function zoomOpen() { return !!(zoom && !zoom.hidden); }
+  function openZoom(img) {
+    if (!zoom) {
+      zoom = document.createElement('div');
+      zoom.className = 'zoom'; zoom.hidden = true;
+      zoom.setAttribute('role', 'dialog'); zoom.setAttribute('aria-modal', 'true');
+      zoom.innerHTML = '<button type="button" class="zoom-x" aria-label="Đóng">×</button><figure><img alt=""><figcaption></figcaption></figure>';
+      zoom.addEventListener('click', function (e) {
+        var zi = $('img', zoom);
+        if (e.target === zi) { zoom.classList.toggle('full'); return; }
+        closeZoom();
+      });
+      document.body.appendChild(zoom);
+    }
+    var zi = $('img', zoom);
+    zi.src = img.currentSrc || img.src; zi.alt = img.alt || '';
+    $('figcaption', zoom).textContent = img.alt || '';
+    zoom.classList.remove('full');
+    zoomFrom = img;
+    zoom.hidden = false;
+    document.documentElement.classList.add('zoom-lock');
+    $('.zoom-x', zoom).focus();
+  }
+  function closeZoom() {
+    if (!zoomOpen()) return;
+    zoom.hidden = true;
+    document.documentElement.classList.remove('zoom-lock');
+    if (zoomFrom) zoomFrom.focus({ preventScroll: true });
   }
 
   function jumpHeading(d) {
@@ -221,8 +260,13 @@
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     var t = e.target, typing = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
 
+    if (zoomOpen()) {
+      if (e.key === 'Escape' || e.key === 'q') { e.preventDefault(); closeZoom(); }
+      else if (e.key === 'f' || e.key === ' ') { e.preventDefault(); zoom.classList.toggle('full'); }
+      return;
+    }
     if (e.key === 'Escape') {
-      if (!help.hidden) { toggleHelp(false); return; }
+      if (!help.hidden){ toggleHelp(false); return; }
       if (termOpen()) { closeTerm(); return; }
       var toc = $('#toc'); if (toc && toc.classList.contains('open')) { toc.classList.remove('open'); return; }
       if (list && !typing && list.busy()) { list.clear(); list.unselect(); }

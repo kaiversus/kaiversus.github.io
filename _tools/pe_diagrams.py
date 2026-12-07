@@ -1,4 +1,4 @@
-"""Sinh sơ đồ SVG cho series PE file (_courses/malware/chapter_2*).
+"""Sinh sơ đồ SVG cho series PE file (_courses/malware/chapter_2*) và bài _blogs/pefile_101.md.
 
     python _tools/pe_diagrams.py [thư_mục_png_xem_trước]
 """
@@ -13,6 +13,7 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Polygon, Circle
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/images/courses/malware/chapter2/diagrams"
+BLOG = ROOT / "assets/images/blogs/pefile"
 PREVIEW = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 
 for f in ["CascadiaMono.ttf", "segoeui.ttf", "seguisb.ttf", "segoeuib.ttf", "seguisym.ttf"]:
@@ -102,9 +103,10 @@ class D:
         s.text(42, y + 15, "NHỚ", size=11, color=ACC, weight="bold")
         s.text(86, y + 15, t, size=11.5, color=TEXT)
 
-    def save(s, name):
-        OUT.mkdir(parents=True, exist_ok=True)
-        s.fig.savefig(OUT / f"{name}.svg", facecolor=BG)
+    def save(s, name, out=None):
+        out = out or OUT
+        out.mkdir(parents=True, exist_ok=True)
+        s.fig.savefig(out / f"{name}.svg", facecolor=BG, metadata={"Date": None})
         if PREVIEW:
             s.fig.savefig(PREVIEW / f"{name}.png", facecolor=BG, dpi=110)
         plt.close(s.fig)
@@ -696,8 +698,328 @@ def triage_flow():
     d.save("triage-flow")
 
 
+# ── blog: pefile 101 ─────────────────────────────────────────────────
+KIND = {"S": (ACC, "Structure"), "L": (AMBER, "object đã xử lý"), "M": (BLUE, "method")}
+
+
+def pf_object_map():
+    d = D(900, 660, "pe = pefile.PE(path): mỗi phần của file nằm ở đâu trong object",
+          "Bên trái là cấu trúc PE, bên phải là đường truy cập tương ứng trong pefile")
+    LX, LW, CX, CW = 28, 250, 350, 522
+    d.text(LX, 88, "CẤU TRÚC PE", size=11, color=SUB, weight="bold")
+    d.text(CX, 88, "TRUY CẬP TRONG PEFILE", size=11, color=SUB, weight="bold")
+    rows = [("DOS Header", "pe.DOS_HEADER.e_lfanew", "S", ACC),
+            ("NT Headers", "pe.NT_HEADERS.Signature", "S", ACC),
+            ("File Header", "pe.FILE_HEADER.NumberOfSections", "S", ACC),
+            ("Optional Header", "pe.OPTIONAL_HEADER.AddressOfEntryPoint", "S", ACC),
+            ("   DataDirectory[16]", "pe.OPTIONAL_HEADER.DATA_DIRECTORY[1]", "S", ACC),
+            ("Section Table", "pe.sections[i]  →  .Name  .get_entropy()", "L", ACC),
+            ("Import Directory", "pe.DIRECTORY_ENTRY_IMPORT", "L", VIOLET),
+            ("Export Directory", "pe.DIRECTORY_ENTRY_EXPORT.symbols", "L", VIOLET),
+            ("Resource Directory", "pe.DIRECTORY_ENTRY_RESOURCE.entries", "L", VIOLET),
+            ("TLS Directory", "pe.DIRECTORY_ENTRY_TLS.struct", "L", VIOLET),
+            ("Base Relocation", "pe.DIRECTORY_ENTRY_BASERELOC", "L", VIOLET),
+            ("Dữ liệu section", "pe.get_data(rva, n)  ·  section.get_data()", "M", BLUE),
+            ("Overlay", "pe.get_overlay()", "M", CORAL)]
+    y = 104
+    for label, code, kind, c in rows:
+        kc, kname = KIND[kind]
+        ls = (0, (4, 3)) if c == CORAL else "-"
+        d.box(LX, y, LW, 28, fc=tint(c, 0.2), ec=c, r=2, ls=ls)
+        d.text(LX + 10, y + 14, label, size=11, color=c, weight="bold")
+        d.line([(LX + LW, y + 14), (CX, y + 14)], color=tint(kc, 0.55), lw=1, ls=(0, (2, 3)))
+        d.box(CX, y, CW, 28, fc=PANEL, ec=LINE, r=3)
+        d.text(CX + 10, y + 14, code, size=11.5, color=kc)
+        d.text(CX + CW - 10, y + 14, kname, size=9.5, color=MUTE, ha="right")
+        y += 33
+    d.legend(28, y + 14, [(ACC, "CHỮ HOA = struct gốc trong WINNT.H"), (AMBER, "pefile đã parse sẵn"),
+                          (BLUE, "hàm đọc dữ liệu")])
+    d.box(28, y + 34, 844, 30, fc=tint(AMBER, 0.08), ec=tint(AMBER, 0.4), r=3)
+    d.text(42, y + 49, "!", size=12, color=AMBER, weight="bold")
+    d.text(62, y + 49, "DIRECTORY_ENTRY_* chỉ có khi file có thư mục đó → kiểm tra hasattr(pe, 'DIRECTORY_ENTRY_EXPORT') trước",
+           size=11, color=TEXT)
+    d.remember("Header là struct, gọi đúng tên field. Thư mục dữ liệu là object đã parse. Byte thô thì dùng get_*.")
+    d.save("pefile-object-map", BLOG)
+
+
+def pf_load_modes():
+    d = D(880, 440, "fast_load: nạp nhanh rồi parse đúng thứ cần",
+          "Chấm đầy = thuộc tính đã có. Chấm rỗng = truy cập sẽ báo AttributeError")
+    cols = [("PE(path)", "mặc định"), ("PE(path,", "fast_load=True)"), ("+ parse_data_", "directories([IMPORT])"),
+            ("+ full_load()", "")]
+    cx = [400, 530, 670, 810]
+    d.box(cx[2] - 72, 80, 144, 290, fc=tint(ACC, 0.07), ec=tint(ACC, 0.35), r=4, z=1)
+    d.text(cx[2], 356, "nên dùng khi quét nhiều file", size=9.5, color=ACC, ha="center")
+    for x, (a, b) in zip(cx, cols):
+        d.text(x, 96, a, size=10.5, color=TEXT, ha="center", weight="bold")
+        d.text(x, 112, b, size=10, color=SUB, ha="center")
+    d.line([(28, 126), (852, 126)], color=LINE)
+    rows = [("DOS / NT / OPTIONAL_HEADER", [1, 1, 1, 1]), ("pe.sections", [1, 1, 1, 1]),
+            ("DIRECTORY_ENTRY_IMPORT", [1, 0, 1, 1]), ("DIRECTORY_ENTRY_EXPORT", [1, 0, 0, 1]),
+            ("DIRECTORY_ENTRY_RESOURCE", [1, 0, 0, 1]), ("DIRECTORY_ENTRY_TLS, DEBUG…", [1, 0, 0, 1])]
+    y = 146
+    for name, vals in rows:
+        d.text(36, y, name, size=11, color=TEXT)
+        for x, v in zip(cx, vals):
+            d.ax.add_patch(Circle((x, y), 6.5, fc=ACC if v else BG, ec=ACC if v else LINE2, lw=1.2, zorder=6))
+        y += 28
+    d.line([(28, y - 8), (852, y - 8)], color=LINE)
+    d.text(36, y + 14, "thời gian parse", size=11, color=SUB)
+    for x, v in zip(cx, [1.0, 0.08, 0.3, 1.0]):
+        d.box(x - 50, y + 8, 100, 10, fc=BG, ec=LINE, r=2)
+        d.box(x - 50, y + 8, 100 * v, 10, fc=AMBER, ec="none", r=2, alpha=0.85)
+    d.remember("Quét hàng loạt: fast_load=True rồi parse_data_directories() đúng thư mục cần. Chưa parse → AttributeError.")
+    d.save("pefile-load-modes", BLOG)
+
+
+def obj_box(d, x, y, w, title, cls, fields, c=AMBER):
+    h = 30 + 24 * len(fields)
+    d.box(x, y, w, h, fc=PANEL, ec=LINE2, r=4)
+    d.box(x, y, w, 30, fc=tint(c, 0.16), ec=LINE2, r=4)
+    d.text(x + 12, y + 15, title, size=11.5, color=c, weight="bold")
+    d.text(x + w - 12, y + 15, cls, size=10, color=MUTE, ha="right")
+    for i, (k, v, col, n) in enumerate(fields):
+        yy = y + 30 + 12 + i * 24
+        d.text(x + 14, yy, k, size=11, color=TEXT)
+        d.text(x + 120, yy, v, size=11, color=col)
+        if n:
+            d.badge(x + w - 18, yy, n, CORAL)
+    return y + h
+
+
+def pf_import_export():
+    d = D(900, 620, "Import và Export trong pefile: object nào chứa gì",
+          "Đường đi từ pe xuống từng hàm, kèm 4 lỗi hay gặp khi viết tool")
+    IX, EX, W = 28, 462, 410
+    d.text(IX, 86, "IMPORT", size=11, color=SUB, weight="bold")
+    d.text(EX, 86, "EXPORT", size=11, color=SUB, weight="bold")
+    b = obj_box(d, IX, 100, W, "pe.DIRECTORY_ENTRY_IMPORT", "list[ImportDescData]", [])
+    d.arrow(IX + 30, b, IX + 30, 160, color=LINE2)
+    d.text(IX + 42, b + 15, "for entry in pe.DIRECTORY_ENTRY_IMPORT:", size=10, color=MUTE)
+    b = obj_box(d, IX, 160, W, "entry", "ImportDescData",
+                [(".dll", "b'KERNEL32.dll'", AMBER, 1), (".struct", "IMAGE_IMPORT_DESCRIPTOR", SUB, None),
+                 (".imports", "list[ImportData]", SUB, None)])
+    d.arrow(IX + 30, b, IX + 30, b + 36, color=LINE2)
+    d.text(IX + 42, b + 18, "for imp in entry.imports:", size=10, color=MUTE)
+    obj_box(d, IX, b + 36, W, "imp", "ImportData",
+            [(".name", "b'CreateFileW'", AMBER, 1), (".address", "0x140003010   VA", CORAL, 2),
+             (".ordinal", "None", SUB, 4), (".hint", "0x00F1", SUB, None)])
+
+    b = obj_box(d, EX, 100, W, "hasattr(pe, 'DIRECTORY_ENTRY_EXPORT')", "EXE thường False", [], c=CORAL)
+    d.arrow(EX + 30, b, EX + 30, 160, color=LINE2)
+    d.text(EX + 42, b + 15, "True → một object, không phải list", size=10, color=MUTE)
+    b = obj_box(d, EX, 160, W, "pe.DIRECTORY_ENTRY_EXPORT", "ExportDirData",
+                [(".name", "b'evil.dll'", AMBER, 1), (".struct", "IMAGE_EXPORT_DIRECTORY", SUB, None),
+                 (".symbols", "list[ExportData]", SUB, None)])
+    d.arrow(EX + 30, b, EX + 30, b + 36, color=LINE2)
+    d.text(EX + 42, b + 18, "for exp in ….symbols:", size=10, color=MUTE)
+    obj_box(d, EX, b + 36, W, "exp", "ExportData",
+            [(".name", "b'Run'", AMBER, 1), (".address", "0x1A30   RVA", CORAL, 3),
+             (".ordinal", "4", SUB, 4), (".forwarder", "None", SUB, None)])
+
+    y = 464
+    for n, k, v in [(1, "Tên là bytes", "entry.dll.decode(), imp.name.decode() — in thẳng ra sẽ thấy b'…'"),
+                    (2, "imp.address là VA", "địa chỉ ô IAT, đã cộng ImageBase sẵn"),
+                    (3, "exp.address là RVA", "muốn VA thì tự cộng pe.OPTIONAL_HEADER.ImageBase"),
+                    (4, "Theo ordinal", "khi đó .name = None → kiểm tra trước khi .decode()")]:
+        d.badge(40, y, n, CORAL)
+        d.text(58, y, k, size=11.5, color=CORAL, weight="bold")
+        d.text(250, y, v, size=11, color=SUB)
+        y += 26
+    d.remember("Import: list → entry.imports → imp. Export: object → .symbols → exp. Nhớ decode và phân biệt VA/RVA.")
+    d.save("pefile-import-export", BLOG)
+
+
+def pf_address_api():
+    d = D(880, 450, "Ba hệ địa chỉ và hàm pefile tương ứng",
+          "Đuôi tên hàm cho biết nó nhận loại địa chỉ nào: …_from_offset hay …_at_rva")
+    boxes = [(28, "File offset", "0x634", "dùng trong hex editor", AMBER),
+             (340, "RVA", "0x1234", "ghi trong header PE", ACC),
+             (652, "VA", "0x140001234", "thấy trong debugger", BLUE)]
+    for x, t, v, note, c in boxes:
+        d.box(x, 92, 200, 72, fc=tint(c, 0.18), ec=c, lw=1.3, r=4)
+        d.text(x + 14, 112, t, size=12.5, color=c, weight="bold")
+        d.text(x + 186, 112, v, size=11.5, color=TEXT, ha="right")
+        d.text(x + 14, 142, note, size=10, color=SUB)
+    for gx, top, bot, c1, c2 in [(284, "get_rva_from_offset() →", "← get_offset_from_rva()", ACC, AMBER),
+                                 (596, "+ ImageBase →", "← − ImageBase", BLUE, ACC)]:
+        d.arrow(gx - 52, 116, gx + 52, 116, color=c1, lw=1.3)
+        d.arrow(gx + 52, 140, gx - 52, 140, color=c2, lw=1.3)
+        d.text(gx, 186, top, size=10.5, color=c1, ha="center")
+        d.text(gx, 204, bot, size=10.5, color=c2, ha="center")
+
+    rend = d.fig.canvas.get_renderer()
+
+    def fn(x, y, pre, suf, c):
+        t = d.text(x, y, pre, size=11, color=SUB)
+        w = t.get_window_extent(rend).width * 72 / d.fig.dpi
+        d.text(x + w, y, suf, size=11, color=c, weight="bold")
+
+    d.line([(28, 228), (852, 228)], color=LINE)
+    cols = [(28, AMBER, [("get_word_", "from_offset"), ("get_dword_", "from_offset"), ("get_qword_", "from_offset"),
+                         ("set_bytes_", "at_offset"), ("get_section_", "by_offset"), ("get_overlay_data_", "start_offset")]),
+            (340, ACC, [("get_data(", "rva, n)"), ("get_dword_", "at_rva"), ("get_string_", "at_rva"),
+                        ("get_string_u_", "at_rva"), ("set_bytes_", "at_rva"), ("get_section_", "by_rva")])]
+    for x, c, items in cols:
+        d.text(x, 248, "ĐỌC / GHI", size=9.5, color=MUTE, weight="bold")
+        for i, (a, b) in enumerate(items):
+            fn(x, 272 + i * 22, a, b, c)
+    d.text(652, 248, "ĐỌC / GHI", size=9.5, color=MUTE, weight="bold")
+    d.text(652, 272, "không có hàm riêng.", size=11, color=SUB)
+    d.text(652, 294, "đổi về RVA trước:", size=11, color=SUB)
+    d.text(652, 320, "rva = va - ImageBase", size=11, color=BLUE, weight="bold")
+    d.text(652, 346, "rồi dùng cột RVA.", size=11, color=SUB)
+    d.remember("_from_offset = vị trí trong file. _at_rva = vị trí khi nạp. Gặp VA thì trừ ImageBase trước.")
+    d.save("pefile-address-api", BLOG)
+
+
+def pf_resource_tree():
+    d = D(900, 590, "DIRECTORY_ENTRY_RESOURCE: cây 3 tầng",
+          "Type → Name/ID → Language → dữ liệu. Malware hay giấu payload trong RT_RCDATA")
+    cols = [(28, 170, "Tầng 1 · Type", ".entries[i]"), (250, 150, "Tầng 2 · Name/ID", ".directory.entries[j]"),
+            (460, 130, "Tầng 3 · Language", ".directory.entries[k]"), (650, 222, "Dữ liệu", ".data.struct")]
+    for x, w, t, code in cols:
+        d.text(x, 88, t, size=10.5, color=SUB, weight="bold")
+        d.text(x, 106, code, size=10, color=ACC)
+    d.line([(28, 120), (872, 120)], color=LINE)
+
+    def node(x, w, y, t, c=TEXT, hot=False, dim=False):
+        ec = CORAL if hot else (LINE if dim else LINE2)
+        d.box(x, y - 13, w, 26, fc=tint(CORAL, 0.18) if hot else PANEL, ec=ec, r=3)
+        d.text(x + 10, y, t, size=11, color=CORAL if hot else (MUTE if dim else c), weight="bold" if hot else "normal")
+
+    def elbow(x1, y1, x2, y2, c=LINE2):
+        m = (x1 + x2) / 2
+        d.line([(x1, y1), (m, y1), (m, y2), (x2, y2)], color=c, lw=1.1)
+
+    node(28, 170, 146, "RT_ICON (3)", dim=True)
+    node(28, 170, 180, "RT_STRING (6)", dim=True)
+    node(28, 170, 248, "RT_RCDATA (10)", hot=True)
+    node(28, 170, 330, "RT_VERSION (16)")
+    node(28, 170, 364, "RT_MANIFEST (24)", dim=True)
+    node(250, 150, 226, "101")
+    node(250, 150, 270, "\"PAYLOAD\"", hot=True)
+    node(250, 150, 330, "1")
+    elbow(198, 248, 250, 226)
+    elbow(198, 248, 250, 270, CORAL)
+    elbow(198, 330, 250, 330)
+    node(460, 130, 226, "1033")
+    node(460, 130, 270, "1033  en-US", hot=True)
+    node(460, 130, 330, "1033")
+    for y, c in [(226, LINE2), (270, CORAL), (330, LINE2)]:
+        elbow(400, y, 460, y, c)
+    d.box(650, 236, 222, 74, fc=tint(CORAL, 0.18), ec=CORAL, lw=1.2, r=4)
+    d.text(662, 254, "OffsetToData = 0x5A2C0", size=11, color=TEXT)
+    d.text(662, 274, "Size         = 0x3E00", size=11, color=TEXT)
+    d.text(662, 296, "entropy 7.9 → payload mã hóa", size=10, color=CORAL)
+    elbow(590, 270, 650, 270, CORAL)
+    d.text(650, 330, "! OffsetToData là RVA,", size=10.5, color=AMBER, weight="bold")
+    d.text(650, 348, "  không phải file offset", size=10.5, color=AMBER)
+
+    d.box(28, 394, 844, 130, fc=PANEL, ec=LINE, r=4)
+    code = ["for t in pe.DIRECTORY_ENTRY_RESOURCE.entries:",
+            "    if t.id != pefile.RESOURCE_TYPE['RT_RCDATA']: continue",
+            "    for n in t.directory.entries:",
+            "        for lang in n.directory.entries:",
+            "            s = lang.data.struct",
+            "            blob = pe.get_data(s.OffsetToData, s.Size)"]
+    for i, ln in enumerate(code):
+        d.text(44, 414 + i * 18, ln, size=11, color=TEXT if i != 5 else ACC)
+    d.remember("Type → Name/ID → Language → data.struct. Đọc bằng pe.get_data(OffsetToData, Size), đừng seek file.")
+    d.save("pefile-resource-tree", BLOG)
+
+
+def pf_is_packed():
+    d = D(880, 400, "peutils.is_probably_packed(pe) tính như thế nào",
+          "Cộng kích thước các section có entropy > 7.4, chia cho kích thước file. Trên 20% → True")
+    X0, X1 = 28, 852
+    segs = [("hdr", 0x400, 0, ACC), (".text", 0x6000, 6.2, BLUE), (".rdata", 0x2000, 4.9, VIOLET),
+            (".data", 0x800, 2.0, VIOLET), (".rsrc", 0xD000, 7.8, CORAL)]
+    total = sum(s[1] for s in segs)
+    k = (X1 - X0) / total
+    d.text(X0, 92, "len(pe.trim()) = 0x15C00", size=11, color=SUB)
+    x = X0
+    for name, size, e, c in segs:
+        w = size * k
+        hot = e > 7.4
+        d.box(x, 106, w, 40, fc=tint(c, 0.3 if hot else 0.15), ec=c, lw=1.3 if hot else 1, r=2)
+        if w > 40:
+            d.text(x + 8, 120, name, size=11, color=c, weight="bold")
+            d.text(x + 8, 137, f"H = {e}", size=10, color=CORAL if hot else SUB)
+        x += w
+    xr = X0 + (total - 0xD000) * k
+    d.line([(xr, 152), (xr, 160), (X1, 160), (X1, 152)], color=CORAL, lw=1)
+    d.text((xr + X1) / 2, 174, "entropy > 7.4 : 0xD000 byte", size=10.5, color=CORAL, ha="center")
+
+    ratio = 0xD000 / total
+    d.text(X0, 214, "tỷ lệ", size=11, color=SUB)
+    d.box(X0 + 60, 206, 600, 16, fc=BG, ec=LINE2, r=3)
+    d.box(X0 + 60, 206, 600 * ratio, 16, fc=CORAL, ec="none", r=3, alpha=0.85)
+    tx = X0 + 60 + 600 * 0.2
+    d.line([(tx, 198), (tx, 230)], color=AMBER, lw=1.5, z=7)
+    d.text(tx, 242, "ngưỡng 20%", size=10, color=AMBER, ha="center")
+    d.text(X0 + 672, 214, f"{ratio * 100:.1f}%  → True", size=12, color=CORAL, weight="bold")
+
+    d.text(X0, 282, "Chỉ là heuristic:", size=11.5, color=TEXT, weight="bold")
+    d.text(X0 + 150, 282, "installer, file chứa ảnh/zip hợp lệ cũng ra True;", size=11, color=SUB)
+    d.text(X0 + 150, 302, "packer chèn thêm byte 0 để hạ entropy có thể ra False.", size=11, color=SUB)
+    d.text(X0 + 150, 322, "Kết hợp thêm IAT, tên section, EP trước khi kết luận.", size=11, color=SUB)
+    d.remember("Ngưỡng nhớ: entropy 7.4 cho từng section, 20% cho cả file. Kết quả True chỉ là gợi ý, không phải kết luận.")
+    d.save("peutils-is-packed", BLOG)
+
+
+def pf_write():
+    d = D(880, 486, "Sửa file bằng pefile: vá tại chỗ được, chèn thêm thì không",
+          "pefile ghi đè byte trên bản sao trong RAM rồi pe.write(). Nó không tự dời các section phía sau")
+    BX, BW = 300, 552
+    segs = [("hdr", 0.12, ACC), (".text", 0.38, BLUE), (".rdata", 0.2, VIOLET), (".rsrc", 0.3, AMBER)]
+
+    def bar(y, patch=None, insert=False):
+        x = BX
+        for name, f, c in segs:
+            w = BW * f
+            if insert and name == ".rdata":
+                d.box(x, y, 60, 30, fc=tint(CORAL, 0.35), ec=CORAL, lw=1.3, r=2)
+                d.text(x + 30, y + 15, "+mới", size=10, color=CORAL, ha="center", weight="bold")
+                x += 60
+            if insert and name in (".rdata", ".rsrc") and x + w > BX + BW:
+                w = BX + BW - x
+            d.box(x, y, w, 30, fc=tint(c, 0.18), ec=c, r=2, ls=(0, (3, 3)) if insert and name in (".rdata", ".rsrc") else "-")
+            d.text(x + 8, y + 15, name, size=10.5, color=c, weight="bold")
+            x += w
+        if patch:
+            px, label = patch
+            d.box(BX + BW * px, y + 4, 14, 22, fc=ACC, ec="none", r=2, z=4)
+            d.text(BX + BW * px + 7, y - 9, label, size=10, color=ACC, ha="center")
+
+    rows = [(112, "OK", ACC, "Sửa field trong header", "pe.OPTIONAL_HEADER.AddressOfEntryPoint = 0x1A30",
+             dict(patch=(0.06, "EP"))),
+            (204, "OK", ACC, "Ghi đè byte có sẵn", "pe.set_bytes_at_rva(0x1234, b'\\x90' * 4)",
+             dict(patch=(0.3, "NOP"))),
+            (296, "KHÔNG", CORAL, "Chèn byte / nới section", "các section sau bị dời → offset trong header sai",
+             dict(insert=True))]
+    for y, st, c, label, code, kw in rows:
+        d.box(28, y, 62, 24, fc=tint(c, 0.25), ec=c, r=3)
+        d.text(59, y + 12, st, size=10.5, color=c, weight="bold", ha="center")
+        d.text(100, y + 12, label, size=11.5, color=TEXT, weight="bold")
+        d.text(28, y + 46, code, size=10.5, color=SUB if st == "OK" else CORAL)
+        bar(y, **kw)
+    ox = BX + BW * 0.5
+    d.line([(ox, 296 - 6), (ox, 296 + 36)], color=CORAL, lw=1, ls=(0, (2, 2)))
+    d.arrow(ox, 296 + 42, ox + 60, 296 + 42, color=CORAL, lw=1.3)
+    d.text(ox + 68, 296 + 42, "dời 0x200 byte", size=10, color=CORAL)
+    d.text(28, 368, "→ phải tự sửa PointerToRawData của mọi section phía sau, SizeOfImage, …", size=10.5, color=CORAL)
+    d.box(28, 394, 824, 28, fc=PANEL, ec=LINE, r=3)
+    d.text(42, 408, "pe.write('fixed.exe')", size=11.5, color=ACC, weight="bold")
+    d.text(232, 408, "ghi ra file mới  ·  pe.write() không tham số → trả về bytes", size=11, color=SUB)
+    d.remember("pefile vá byte, không dời cấu trúc. Rất hợp để sửa header bị làm hỏng cho IDA/Ghidra đọc lại được.")
+    d.save("pefile-write", BLOG)
+
+
 if __name__ == "__main__":
     for fn in [pe_layout, dos_hex, packer_flow, tls_timeline, section_table, rva_to_raw, size_mismatch,
-               iat_before_after, api_hiding, eat_lookup, triage_flow]:
+               iat_before_after, api_hiding, eat_lookup, triage_flow,
+               pf_object_map, pf_load_modes, pf_import_export, pf_address_api, pf_resource_tree,
+               pf_is_packed, pf_write]:
         fn()
         print("ok", fn.__name__)
