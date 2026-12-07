@@ -299,6 +299,9 @@ kbd {
 .copy-btn:hover { color: var(--k-text); border-color: var(--k-sub); }
 .copy-btn.ok { color: var(--k-acc); border-color: var(--k-acc); opacity: 1; }
 
+.prose .mermaid { margin: 2em 0; padding: 20px; background: var(--k-bg-2); border: 1px solid var(--k-line); border-radius: 4px; text-align: center; overflow-x: auto; }
+.prose .mermaid svg { max-width: 100%; height: auto; }
+
 .prose .table-wrap { overflow-x: auto; margin: 1.6em 0; border: 1px solid var(--k-line); border-radius: 4px; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin: 0; }
 .prose th, .prose td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--k-line); vertical-align: top; }

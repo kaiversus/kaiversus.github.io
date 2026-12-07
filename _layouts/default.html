@@ -157,5 +157,8 @@ URL: {{ site.url }}{{ blog.url }}
 </script>
 <script src="{{ '/assets/js/web-term.js?v=5' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/keys.js?v=1' | relative_url }}" defer></script>
+<script>
+if(document.querySelector('.mermaid')){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js';s.onload=function(){mermaid.initialize({startOnLoad:true,theme:'dark',themeVariables:{primaryColor:'#161b17',primaryTextColor:'#e4ece6',primaryBorderColor:'#2a322c',lineColor:'#7ed69a',secondaryColor:'#101411',tertiaryColor:'#0a0c0b',fontFamily:'IBM Plex Mono',fontSize:'13px'}})};document.head.appendChild(s)}
+</script>
 </body>
 </html>
