@@ -274,6 +274,44 @@ kbd {
 .prose img { display: block; margin: 1.6em auto; border: 1px solid var(--k-line); border-radius: 4px; }
 .prose figure figcaption { font: 400 12px var(--k-mono); color: var(--k-mute); text-align: center; margin-top: -1em; }
 
+/* ── chú thích thuật ngữ (gloss.js) ── */
+.prose abbr { text-decoration: none; border: 0; }
+.prose .gloss {
+  cursor: help; border-radius: 2px; outline: none;
+  text-decoration: underline dotted var(--k-acc); text-decoration-thickness: 1.5px; text-underline-offset: 4px;
+  transition: color .15s, background-color .15s;
+}
+.prose .gloss:hover, .prose .gloss.is-open, .prose .gloss:focus-visible { color: var(--k-acc-2); background: var(--k-acc-bg); }
+.prose .gloss:focus-visible { box-shadow: 0 0 0 1px var(--k-acc); }
+.gloss-tip {
+  --gt-arrow: 50%;
+  position: absolute; z-index: 60; left: 0; top: 0;
+  width: max-content; max-width: min(340px, calc(100vw - 16px));
+  padding: 10px 12px 11px; border: 1px solid var(--k-line-2); border-radius: 5px;
+  background: var(--k-bg-2); color: var(--k-sub);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .55);
+  font: 400 13.5px/1.55 var(--k-sans); text-align: left;
+  opacity: 0; transform: translateY(4px); transition: opacity .14s var(--k-ease), transform .14s var(--k-ease);
+  pointer-events: auto;
+}
+.gloss-tip.is-below { transform: translateY(-4px); }
+.gloss-tip.is-on { opacity: 1; transform: none; }
+.gloss-tip::after {
+  content: ''; position: absolute; left: var(--gt-arrow); bottom: -5px;
+  width: 8px; height: 8px; margin-left: -4px; transform: rotate(45deg);
+  background: var(--k-bg-2); border: solid var(--k-line-2); border-width: 0 1px 1px 0;
+}
+.gloss-tip.is-below::after { bottom: auto; top: -5px; border-width: 1px 0 0 1px; }
+.gloss-tip .gt-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin-bottom: 3px; }
+.gloss-tip .gt-term { font: 600 12.5px var(--k-mono); color: var(--k-acc); }
+.gloss-tip .gt-full { font: 400 12px var(--k-mono); color: var(--k-mute); }
+.gloss-tip .gt-desc { margin: 0; color: var(--k-text); }
+.gloss-tip code { font: 400 .88em var(--k-mono); color: #d5eedc; background: var(--k-bg-3); border: 1px solid var(--k-line); border-radius: 3px; padding: .05em .32em; }
+.gloss-tip .gt-link { display: inline-block; margin-top: 6px; font: 400 12px var(--k-mono); color: var(--k-acc); text-decoration: none; }
+.gloss-tip .gt-link:hover { color: var(--k-acc-2); text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .gloss-tip { transition: none; transform: none !important; } }
+@media print { .gloss-tip { display: none !important; } .prose .gloss { text-decoration: none; } }
+
 .prose :not(pre) > code {
   font: 400 .86em var(--k-mono); color: #d5eedc;
   background: var(--k-bg-3); border: 1px solid var(--k-line); border-radius: 3px; padding: .1em .38em;

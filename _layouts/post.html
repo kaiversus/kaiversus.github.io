@@ -64,3 +64,10 @@ layout: default
     <a class="back" href="{{ '/' | append: page.collection | append: '/' | relative_url }}" data-back>cd ..</a>
   </footer>
 </article>
+
+{%- comment -%} Chú thích thuật ngữ: từ điển _data/glossary.yml + front matter `glossary: true` để tự gắn {%- endcomment -%}
+<script>
+  window.GLOSSARY = {% if site.data.glossary %}{{ site.data.glossary | jsonify }}{% else %}{}{% endif %};
+  window.GLOSSARY_AUTO = {% if page.glossary %}true{% else %}false{% endif %};
+</script>
+<script src="{{ '/assets/js/gloss.js?v=1' | relative_url }}" defer></script>
