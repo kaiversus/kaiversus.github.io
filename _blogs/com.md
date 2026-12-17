@@ -74,13 +74,17 @@ Khi `client` gọi `CoCreateInstance(rclsid, pUnkOuter, dwClsContext, riid, ppv)
 
 <img src="/assets/images/blogs/com/img_08.png" alt="img_08.png" style="width: 100%;">
 
-Khi viết `client` bằng C/C++, bạn có sẵn file header định nghĩa `IID` và bố cục `vtable`, nên lời gọi method nhảy thẳng tới offset cố định trong `vtable` (**Early Binding**). Tuy nhiên, các ngôn ngữ kịch bản như PowerShell, VBScript hay JScript không biên dịch sẵn header C++, nên chúng phải đi đường vòng thông qua **COM Automation** (**Late Binding**):
+Ở phần `IUnknown`, ta đã thấy mọi lời gọi COM trong C++ đều đi theo đường `pInterface → lpVtbl → Method()`. Tuy nhiên, để compiler C++ biết chính xác `SetPath` nằm ở ô số mấy trong `vtable` và nhận vào kiểu tham số gì, chương trình bắt buộc phải `#include` sẵn file header (`.h`) định nghĩa `IID` và `struct` của `interface` ngay từ lúc **compile-time**. Cách gọi nhảy thẳng vào offset cố định này gọi là **Early Binding**, cho tốc độ rất nhanh và không tốn chi phí tra cứu lúc chạy.
 
-1. Dịch chuỗi tên dễ đọc (`ProgID`, ví dụ `"Shell.Application"`) sang `CLSID` bằng [[CLSIDFromProgID::Win32/COM API ánh xạ một chuỗi ProgID dễ đọc (ví dụ "Shell.Application") sang mã CLSID 128-bit tương ứng trong Registry]].
-2. Xin interface [[IDispatch::Interface chuẩn của COM Automation cho phép gọi method/property động theo tên tại runtime thông qua GetIDsOfNames và Invoke]].
-3. Gọi `GetIDsOfNames` để hỏi mã số `DISPID` của tên hàm (ví dụ `"ShellExecute"`), rồi gọi `Invoke` để thực thi hàm đó kèm mảng tham số.
+Vấn đề đặt ra là các ngôn ngữ kịch bản như **PowerShell, VBScript hay JScript** không có bước biên dịch với file header C++. Vậy làm sao một dòng script ngắn ngủi như `$shell.ShellExecute(...)` vẫn gọi được COM object? Câu trả lời là **Late Binding** (hay **COM Automation**): thay vì nhảy thẳng vào `vtable` theo offset, mọi COM object hỗ trợ script đều triển khai chung một interface chuẩn là [[IDispatch::Interface chuẩn của COM Automation cho phép gọi method/property động theo tên tại runtime thông qua GetIDsOfNames và Invoke]].
 
-> **Góc nhìn Offensive:** Các initial-access script (VBScript/JScript) rất ưa chuộng `Late Binding` vì chỉ cần gọi thẳng theo tên `ProgID` và tên method mà không cần định nghĩa `struct` hay `vtable`, dễ dàng tương tác với `WScript.Shell`, `ADODB.Stream` hoặc `Shell.Application`.
+Khi một script gọi hàm thông qua `IDispatch`, quá trình giải mã và thực thi diễn ra tại **runtime** qua 3 bước:
+
+1. **Từ tên dễ đọc (`ProgID`) tìm ra `CLSID`:** Người viết script không cần nhớ chuỗi GUID 128-bit mà chỉ cần dùng tên ngắn (`ProgID`, ví dụ `"Shell.Application"`). Runtime gọi [[CLSIDFromProgID::Win32/COM API ánh xạ một chuỗi ProgID dễ đọc (ví dụ "Shell.Application") sang mã CLSID 128-bit tương ứng trong Registry]] để tra khóa `HKCR\Shell.Application\CLSID`, lấy `CLSID` thật rồi gọi `CoCreateInstance` xin `interface` `IDispatch`.
+2. **Hỏi mã số của hàm (`GetIDsOfNames`):** Vì không biết `ShellExecute` nằm ở ô nào trong `vtable`, `client` gọi `IDispatch::GetIDsOfNames("ShellExecute")` để hỏi chính COM object: *"Hàm tên `ShellExecute` bên trong bạn có mã số (`DISPID`) là bao nhiêu?"*.
+3. **Đóng gói tham số và gọi gián tiếp (`Invoke`):** Sau khi nhận được con số `DISPID`, `client` gói các tham số truyền vào thành mảng `VARIANT` (`DISPPARAMS`) rồi gọi `IDispatch::Invoke(DISPID, ...)`. Lúc này COM object tự tra `DISPID` để nhảy vào hàm thật bên trong.
+
+> **Góc nhìn Offensive:** Các initial-access script (VBScript/JScript) rất ưa chuộng `Late Binding` vì chỉ cần gọi thẳng theo `ProgID` và tên hàm bằng chuỗi text (`WScript.Shell`, `ADODB.Stream`, `Shell.Application`) mà không cần định nghĩa `struct` hay `vtable`. Tuy nhiên, chính vì tên hàm và tham số đi qua `GetIDsOfNames` / `Invoke` ở dạng chuỗi/runtime nên các giải pháp như `AMSI` rất dễ bắt được nếu script không được làm rối.
 
 ---
 
@@ -88,12 +92,18 @@ Khi viết `client` bằng C/C++, bạn có sẵn file header định nghĩa `II
 
 <img src="/assets/images/blogs/com/img_09.png" alt="img_09.png" style="width: 100%;">
 
-COM đóng vai trò cầu nối hai chiều giữa unmanaged native code (C/C++) và managed `.NET`:
+COM ra đời cho thế giới **Native C/C++** (unmanaged memory: tự quản lý vòng đời bằng `AddRef`/`Release`, làm việc với raw pointer và trả lỗi qua `HRESULT`). Trong khi đó, **`.NET` (C#, PowerShell)** chạy bên trong **CLR (Common Language Runtime)** (managed memory: có Garbage Collector tự thu gom rác, quản lý kiểu `System.String` và ném `Exception`). Vì hai thế giới này có mô hình bộ nhớ hoàn toàn khác nhau, CLR phải dựng lên các lớp bọc trung gian để phiên dịch qua lại:
 
-- **RCW (Runtime Callable Wrapper):** Khi code .NET/PowerShell gọi vào một COM object, CLR tạo ra `RCW` làm `proxy` để bọc `interface pointer` và tự động quản lý `AddRef`/`Release` (hoặc giải phóng chủ động qua [[Marshal::ReleaseComObject::API của .NET System.Runtime.InteropServices.Marshal dùng để giảm reference count của Runtime Callable Wrapper (RCW) và giải phóng COM proxy ngay lập tức]]).
-- **CCW (COM Callable Wrapper):** Ngược lại, khi một native process gọi vào một `.NET assembly` đã đăng ký COM (`InprocServer32` trỏ tới `mscoree.dll`), CLR tạo ra `CCW` dựng sẵn `vtable` chuẩn COM để native code gọi vào method C# như gọi một COM object bình thường.
+1. **Từ .NET gọi xuống Native COM (`RCW`: Runtime Callable Wrapper):**
+   Khi bạn chạy `New-Object -ComObject ...` trong PowerShell hoặc gọi COM từ C#, CLR không đưa thẳng `interface pointer` cho code managed mà tạo ra một object trung gian gọi là **RCW** bọc bên ngoài. Phía .NET nhìn `RCW` như một object C# bình thường, còn bên dưới `RCW` tự chuyển đổi kiểu dữ liệu và âm thầm gọi `AddRef`/`Release` lên COM object thật.
+   Điểm cần lưu ý là `RCW` chỉ gọi `Release()` khi **Garbage Collector (GC)** của .NET chạy dọn rác, khiến COM object có thể bị giữ sống lâu hơn dự kiến. Do đó, trong các kịch bản cần giải phóng tài nguyên ngay lập tức (như Lab 2 bên dưới), ta phải gọi [[Marshal::ReleaseComObject::API của .NET System.Runtime.InteropServices.Marshal dùng để giảm reference count của Runtime Callable Wrapper (RCW) và giải phóng COM proxy ngay lập tức]] để ép `RCW` trả quyền sở hữu ngay.
 
-Nếu khóa đăng ký COM của `.NET assembly` gắn kèm `AppId`, Windows sẽ khởi chạy `dllhost.exe` (**COM Surrogate**) làm host process thay vì nạp `mscoree.dll` trực tiếp vào `client` process. Đây là cách các loader hiện đại tách biệt hoàn toàn `.NET` payload sang `dllhost.exe` để làm mờ dấu vết `process` gốc.
+2. **Từ Native C/C++ gọi ngược vào .NET (`CCW`: COM Callable Wrapper):**
+   Ngược lại, nếu bạn viết một DLL bằng C# (`.NET assembly`) nhưng muốn một chương trình C/C++ gọi nó qua `CoCreateInstance` như một COM object bình thường, bạn đánh dấu class C# bằng `[ComVisible(true)]` và `[Guid("...")]`.
+   Lúc này, trong Registry khóa `InprocServer32` không trỏ thẳng vào file `.NET` DLL (vì native `LoadLibrary` không tự chạy được mã IL của .NET), mà trỏ tới **`mscoree.dll`** (engine khởi động CLR của Windows). Khi native `client` gọi `CoCreateInstance`, `ole32.dll` nạp `mscoree.dll`, khởi tạo `CLR` + `AppDomain` để tải `.NET assembly`, rồi sinh ra **CCW**. Lớp `CCW` này dựng sẵn một `vtable` chuẩn COM cho phía C/C++ gọi vào; khi nhận lời gọi, `CCW` dịch tham số từ native sang managed rồi chuyển tiếp vào method C# tương ứng.
+
+3. **Tách process bằng COM Surrogate (`dllhost.exe` + `AppId`):**
+   Nếu chỉ cấu hình `InprocServer32 -> mscoree.dll`, toàn bộ `CLR` sẽ bị nạp trực tiếp vào `client` process (ví dụ một process C++ thuần túy bỗng nhiên tải `clr.dll`, rất dễ gây chú ý). Để tránh điều này, Registry COM cho phép gắn thêm khóa `AppId` (`DllSurrogate`). Khi thấy `AppId`, `ole32.dll` không nạp `mscoree.dll` vào `client` nữa mà nhờ `SCM` khởi chạy **`dllhost.exe`** (`COM Surrogate` process hợp pháp của Windows). Toàn bộ `CLR`, `CCW` và `.NET assembly` sẽ chạy cô lập bên trong `dllhost.exe`, còn `client` native chỉ giao tiếp với `dllhost.exe` qua `proxy`/`stub` (`LRPC`).
 
 ---
 
@@ -203,7 +213,7 @@ int main() {
 
 ### Lab 2 (PowerShell): `Late Binding` (`IDispatch`), `LRPC` Marshaling & `RCW`
 
-Đoạn PowerShell dưới đây kích hoạt một `out-of-process server` (`Shell.Application`), đi qua `IDispatch` (`Late Binding`), `marshal` 5 tham số qua `LRPC` để tiến trình `explorer.exe` tự khởi chạy `calc.exe`, rồi giải phóng `RCW` chủ động:
+Đoạn PowerShell dưới đây kích hoạt một `out-of-process server` (`Shell.Application`), đi qua `IDispatch` (`Late Binding`), `marshal` 5 tham số qua `LRPC` để `explorer.exe` process tự khởi chạy `calc.exe`, rồi giải phóng `RCW` chủ động:
 
 ```powershell
 $ErrorActionPreference = "Stop"
