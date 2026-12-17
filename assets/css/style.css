@@ -16,6 +16,18 @@
   --k-amber:   #e9c98b;
   --k-coral:   #f2a7a0;
   --green:     var(--k-acc); /* web-term.css dùng biến này */
+  --k-hi:      #fff;                       /* tiêu đề khi hover */
+  --k-prose:   #d6d6d2;
+  --k-code:    #d5eedc;
+  --k-pre:     #d4d4d0;
+  --k-glow:    rgba(126, 214, 154, .22);
+  --k-shadow:  rgba(0, 0, 0, .55);
+  --k-overlay: rgba(5, 5, 6, .72);
+  --k-overlay-2: rgba(5, 5, 6, .9);
+  --k-thumb:   grayscale(.35) brightness(.9);
+  /* Rouge */
+  --s-com: #6a6a66; --s-kw: #7ed69a; --s-str: #e9c98b; --s-fn: #ebe4c7;
+  --s-num: #c9b6f0; --s-op: #9a9a96; --s-bi: #9cc3d5; --s-del: #f2a7a0;
 
   --k-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --k-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
@@ -24,6 +36,39 @@
   --k-gutter: clamp(16px, 4vw, 32px);
   --k-ease: cubic-bezier(.2, .7, .2, 1);
   color-scheme: dark;
+}
+
+/* ── Theme sáng: giấy ngả xanh, mực đen ánh lục, xanh lá đậm cho đủ tương phản (AA) ── */
+:root[data-theme="light"] {
+  --k-bg:      #f7f8f5;
+  --k-bg-2:    #eef1ec;
+  --k-bg-3:    #e5e9e3;
+  --k-line:    #dce2da;
+  --k-line-2:  #c3cbc2;
+  --k-text:    #141b16;
+  --k-sub:     #47524a;
+  --k-mute:    #6f7a72;
+  --k-acc:     #17773d;
+  --k-acc-2:   #0d5a2c;
+  --k-acc-bg:  rgba(23, 119, 61, .10);
+  --k-amber:   #8f6110;
+  --k-coral:   #b2443a;
+  --k-hi:      #000;
+  --k-prose:   #262d28;
+  --k-code:    #1d4d2f;
+  --k-pre:     #222924;
+  --k-glow:    transparent;
+  --k-shadow:  rgba(20, 30, 22, .16);
+  --k-overlay: rgba(28, 34, 30, .38);
+  --k-overlay-2: rgba(240, 243, 238, .94);
+  --k-thumb:   grayscale(.2);
+  --s-com: #8a928c; --s-kw: #17773d; --s-str: #8f6110; --s-fn: #4f4316;
+  --s-num: #6a45bf; --s-op: #5f6862; --s-bi: #1f6a8a; --s-del: #b2443a;
+  color-scheme: light;
+}
+/* chỉ chuyển màu mượt khi người dùng bấm đổi theme, không chuyển lúc tải trang */
+.theme-anim, .theme-anim *, .theme-anim *::before, .theme-anim *::after {
+  transition: background-color .25s ease, border-color .25s ease, color .25s ease, fill .25s ease !important;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -61,6 +106,18 @@ kbd {
 .site-nav a[aria-current="page"] { color: var(--k-text); }
 .site-nav a[aria-current="page"]::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--k-acc); }
 .key-hint { background: none; border: 0; padding: 0; cursor: pointer; }
+.theme-btn {
+  display: inline-grid; place-items: center; width: 26px; height: 22px; padding: 0; cursor: pointer;
+  background: none; border: 1px solid var(--k-line-2); border-radius: 3px; color: var(--k-sub);
+  transition: color .15s, border-color .15s;
+}
+.theme-btn:hover { color: var(--k-acc); border-color: var(--k-acc); }
+.theme-btn svg { width: 13px; height: 13px; display: block; }
+.theme-btn .i-sun { display: none; }
+:root[data-theme="light"] .theme-btn .i-sun { display: block; }
+:root[data-theme="light"] .theme-btn .i-moon { display: none; }
+/* help-box, help-head nổi lên một chút trên nền sáng */
+:root[data-theme="light"] .help-box { box-shadow: 0 18px 50px var(--k-shadow); }
 
 .brand .b-user { color: var(--k-acc); font-weight: 600; }
 .brand .b-at { color: var(--k-mute); font-weight: 400; }
@@ -73,7 +130,7 @@ kbd {
 .ascii-art {
   margin: 0; font: 400 clamp(5.2px, 1.32vw, 13.5px)/1.18 var(--k-mono); letter-spacing: 0;
   color: var(--k-acc); white-space: pre; overflow: hidden;
-  text-shadow: 0 0 14px rgba(126, 214, 154, .22);
+  text-shadow: 0 0 14px var(--k-glow);
   opacity: 0; animation: boot .6s steps(6, end) .05s forwards;
 }
 @keyframes boot { 0% { opacity: 0; clip-path: inset(0 0 100% 0); } 100% { opacity: 1; clip-path: inset(0 0 0 0); } }
@@ -147,7 +204,7 @@ kbd {
 .row-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font: 400 12px/1.6 var(--k-mono); color: var(--k-mute); }
 .row-tag::before { content: '#'; opacity: .55; }
 .row-link:hover, .row.is-sel .row-link { background: var(--k-bg-2); border-left-color: var(--k-acc); }
-.row-link:hover .row-title, .row.is-sel .row-title { color: #fff; }
+.row-link:hover .row-title, .row.is-sel .row-title { color: var(--k-hi); }
 .row.is-sel .row-date { color: var(--k-sub); }
 .row mark { background: var(--k-acc-bg); color: var(--k-acc-2); border-radius: 2px; }
 .rows-empty { font: 400 13px var(--k-mono); color: var(--k-mute); padding: 24px 0 80px; }
@@ -186,7 +243,7 @@ kbd {
 .card { border: 1px solid var(--k-line-2); border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; background: var(--k-bg); transition: border-color .18s var(--k-ease), background .18s var(--k-ease); }
 .card:hover, .card.is-sel { border-color: var(--k-acc); background: var(--k-bg-2); }
 .card-thumb { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--k-bg-3); border-bottom: 1px solid var(--k-line); overflow: hidden; font: 400 12px var(--k-mono); color: var(--k-mute); text-decoration: none; }
-.card-thumb img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.35) brightness(.9); transition: filter .25s, transform .4s var(--k-ease); }
+.card-thumb img { width: 100%; height: 100%; object-fit: cover; filter: var(--k-thumb); transition: filter .25s, transform .4s var(--k-ease); }
 .card:hover .card-thumb img, .card.is-sel .card-thumb img { filter: none; transform: scale(1.02); }
 .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .card-meta { font: 400 12px var(--k-mono); color: var(--k-mute); display: flex; gap: 10px; }
@@ -246,7 +303,7 @@ kbd {
 .back:hover { color: var(--k-text); }
 
 /* ── Nội dung (prose) ─────────────────────────────── */
-.prose { max-width: 72ch; font-size: 16.5px; line-height: 1.78; color: #d6d6d2; overflow-wrap: break-word; }
+.prose { max-width: 72ch; font-size: 16.5px; line-height: 1.78; color: var(--k-prose); overflow-wrap: break-word; }
 .prose > :first-child { margin-top: 0; }
 .prose p, .prose ul, .prose ol, .prose blockquote, .prose table, .prose figure { margin: 0 0 1.2em; }
 .prose h1, .prose h2, .prose h3, .prose h4 { color: var(--k-text); font-family: var(--k-sans); letter-spacing: -.015em; scroll-margin-top: 24px; position: relative; }
@@ -271,7 +328,7 @@ kbd {
 .prose hr { border: 0; border-top: 1px dashed var(--k-line-2); margin: 3em 0; }
 .prose blockquote { border-left: 2px solid var(--k-acc); padding: .2em 0 .2em 1.1em; color: var(--k-sub); }
 .prose blockquote > :last-child { margin-bottom: 0; }
-.prose img { display: block; margin: 1.6em auto; border: 1px solid var(--k-line); border-radius: 4px; }
+.prose img { display: block; margin: 1.6em auto; max-width: 100%; height: auto; border: 1px solid var(--k-line); border-radius: 4px; }
 .prose figure figcaption { font: 400 12px var(--k-mono); color: var(--k-mute); text-align: center; margin-top: -1em; }
 
 /* ── chú thích thuật ngữ (gloss.js) ── */
@@ -289,7 +346,7 @@ kbd {
   width: max-content; max-width: min(340px, calc(100vw - 16px));
   padding: 10px 12px 11px; border: 1px solid var(--k-line-2); border-radius: 5px;
   background: var(--k-bg-2); color: var(--k-sub);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, .55);
+  box-shadow: 0 10px 30px var(--k-shadow);
   font: 400 13.5px/1.55 var(--k-sans); text-align: left;
   opacity: 0; transform: translateY(4px); transition: opacity .14s var(--k-ease), transform .14s var(--k-ease);
   pointer-events: auto;
@@ -306,14 +363,14 @@ kbd {
 .gloss-tip .gt-term { font: 600 12.5px var(--k-mono); color: var(--k-acc); }
 .gloss-tip .gt-full { font: 400 12px var(--k-mono); color: var(--k-mute); }
 .gloss-tip .gt-desc { margin: 0; color: var(--k-text); }
-.gloss-tip code { font: 400 .88em var(--k-mono); color: #d5eedc; background: var(--k-bg-3); border: 1px solid var(--k-line); border-radius: 3px; padding: .05em .32em; }
+.gloss-tip code { font: 400 .88em var(--k-mono); color: var(--k-code); background: var(--k-bg-3); border: 1px solid var(--k-line); border-radius: 3px; padding: .05em .32em; }
 .gloss-tip .gt-link { display: inline-block; margin-top: 6px; font: 400 12px var(--k-mono); color: var(--k-acc); text-decoration: none; }
 .gloss-tip .gt-link:hover { color: var(--k-acc-2); text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .gloss-tip { transition: none; transform: none !important; } }
 @media print { .gloss-tip { display: none !important; } .prose .gloss { text-decoration: none; } }
 
 .prose :not(pre) > code {
-  font: 400 .86em var(--k-mono); color: #d5eedc;
+  font: 400 .86em var(--k-mono); color: var(--k-code);
   background: var(--k-bg-3); border: 1px solid var(--k-line); border-radius: 3px; padding: .1em .38em;
 }
 .prose pre, .prose div.highlight {
@@ -321,7 +378,7 @@ kbd {
   border: 1px solid var(--k-line); border-radius: 4px;
 }
 .prose div.highlight pre { margin: 0; border: 0; background: none; }
-.prose pre { padding: 16px 18px; overflow-x: auto; font: 400 13.5px/1.65 var(--k-mono); color: #d4d4d0; tab-size: 4; }
+.prose pre { padding: 16px 18px; overflow-x: auto; font: 400 13.5px/1.65 var(--k-mono); color: var(--k-pre); tab-size: 4; }
 .prose pre code { font: inherit; background: none; border: 0; padding: 0; color: inherit; }
 .prose .code-lang {
   position: absolute; top: 0; left: 14px; transform: translateY(-50%);
@@ -344,15 +401,15 @@ kbd {
 .prose tr:last-child td { border-bottom: 0; }
 
 /* Rouge — tông trầm pastel */
-.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs, .highlight .cp { color: #6a6a66; font-style: italic; }
-.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .kc { color: #7ed69a; }
-.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sb, .highlight .dl, .highlight .se, .highlight .sh, .highlight .si { color: #e9c98b; }
-.highlight .nf, .highlight .fm, .highlight .nc { color: #ebe4c7; }
-.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: #c9b6f0; }
-.highlight .o, .highlight .ow, .highlight .p { color: #9a9a96; }
-.highlight .nb, .highlight .bp, .highlight .nv, .highlight .vi { color: #9cc3d5; }
-.highlight .na, .highlight .nt { color: #7ed69a; }
-.highlight .gd { color: #f2a7a0; } .highlight .gi { color: #7ed69a; }
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs, .highlight .cp { color: var(--s-com); font-style: italic; }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .kc { color: var(--s-kw); }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sb, .highlight .dl, .highlight .se, .highlight .sh, .highlight .si { color: var(--s-str); }
+.highlight .nf, .highlight .fm, .highlight .nc { color: var(--s-fn); }
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: var(--s-num); }
+.highlight .o, .highlight .ow, .highlight .p { color: var(--s-op); }
+.highlight .nb, .highlight .bp, .highlight .nv, .highlight .vi { color: var(--s-bi); }
+.highlight .na, .highlight .nt { color: var(--s-kw); }
+.highlight .gd { color: var(--s-del); } .highlight .gi { color: var(--s-kw); }
 .highlight .err { color: inherit; background: none; }
 
 /* ── Trang thường (about…) ────────────────────────── */
@@ -388,16 +445,18 @@ kbd {
 
 .web-term-toggle { display: none !important; }
 .web-term-window { bottom: 40px !important; }
+/* terminal luôn tối, kể cả ở theme sáng */
+:root[data-theme="light"] .web-term-window { --green: #7ed69a; color-scheme: dark; box-shadow: 0 16px 40px var(--k-shadow) !important; }
 
 /* ── Help (man page) ──────────────────────────────── */
-.help { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(5, 5, 6, .72); padding: 16px; animation: fade .15s ease; }
+.help { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: var(--k-overlay); padding: 16px; animation: fade .15s ease; }
 .help[hidden] { display: none; }
 
 /* ── Phóng to ảnh ─────────────────────────────────── */
 .prose img.zoomable { cursor: zoom-in; transition: border-color .15s ease; }
 .prose img.zoomable:hover, .prose img.zoomable:focus-visible { border-color: var(--k-line-2); outline: none; }
 .zoom-lock, .zoom-lock body { overflow: hidden; }
-.zoom { position: fixed; inset: 0; z-index: 70; overflow: auto; background: rgba(5, 5, 6, .9); cursor: zoom-out; animation: fade .15s ease; }
+.zoom { position: fixed; inset: 0; z-index: 70; overflow: auto; background: var(--k-overlay-2); cursor: zoom-out; animation: fade .15s ease; }
 .zoom[hidden] { display: none; }
 .zoom figure { margin: 0; min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px 16px; box-sizing: border-box; }
 .zoom img { display: block; max-width: 96vw; max-height: calc(100vh - 80px); width: auto; height: auto; background: var(--k-bg); border: 1px solid var(--k-line-2); border-radius: 4px; cursor: zoom-in; }

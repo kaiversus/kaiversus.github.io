@@ -51,3 +51,11 @@ defaults:
     values:
       layout: "blog"
 
+exclude:
+  - studio
+  - studio/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+

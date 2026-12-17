@@ -279,6 +279,7 @@
     var k = e.key;
     if (k === '?') { e.preventDefault(); toggleHelp(true); return; }
     if (k === ':') { e.preventDefault(); openTerm(); return; }
+    if (k === 'b' && !e.ctrlKey && !e.metaKey && !e.altKey && window.kvTheme) { e.preventDefault(); flash(window.kvTheme.toggle() === 'light' ? 'theme: light' : 'theme: dark'); return; }
     if (k === 'G') { e.preventDefault(); if (list && !prose) list.last(); else scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' }); return; }
     if (k === 'g') {
       var now = Date.now();
