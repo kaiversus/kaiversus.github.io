@@ -1,6 +1,6 @@
 # _config.yml
 title: kaiversus
-description: "kaiversus — malware development: writeups, courses, reports."
+description: "kaiversus: malware development writeups, courses and reports."
 url: "https://kaiversus.github.io"
 baseurl: ""
 timezone: "Asia/Ho_Chi_Minh"

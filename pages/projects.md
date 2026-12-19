@@ -6,8 +6,8 @@ permalink: /projects/
 {%- assign sections = 'career|MAIN|career_operations|Professional tools & research artifacts;personal|SIDE|personal_lab|Experiments, utilities & fun stuff' | split: ';' -%}
 <section class="wrap page-head">
   <div class="page-path">~/home/kai/projects <span>[DIR]</span></div>
-  <h1>Projects<em>.</em></h1>
-  <p>Github repositories · coding tools · personal malware samples.</p>
+  <h1>Projects</h1>
+  <p>Github repositories, coding tools and personal malware samples.</p>
 </section>
 
 <section class="wrap">
@@ -16,7 +16,7 @@ permalink: /projects/
     {%- assign f = s | split: '|' -%}
     {%- assign items = site.projects | where: 'category', f[0] | sort: 'date' | reverse -%}
     {%- if items.size > 0 -%}
-    <div class="group">
+    <div class="group group-flat">
       <div class="group-head"><span class="sec-tag">[{{ f[1] }}]</span> {{ f[2] }} <span>{{ f[3] }}</span></div>
       <ol class="cards">
         {%- for p in items -%}
@@ -30,8 +30,8 @@ permalink: /projects/
             {%- if p.description -%}<p class="card-desc">{{ p.description }}</p>{%- endif -%}
             <div class="card-links">
               <a href="{{ p.url | relative_url }}">$ logs</a>
-              {%- if p.demo_link -%}<a href="{{ p.demo_link }}" target="_blank" rel="noopener">demo ↗</a>{%- endif -%}
-              {%- if p.github_link -%}<a href="{{ p.github_link }}" target="_blank" rel="noopener">github ↗</a>{%- endif -%}
+              {%- if p.demo_link -%}<a href="{{ p.demo_link }}" target="_blank" rel="noopener">demo</a>{%- endif -%}
+              {%- if p.github_link -%}<a href="{{ p.github_link }}" target="_blank" rel="noopener">github</a>{%- endif -%}
             </div>
           </div>
         </li>
@@ -48,5 +48,5 @@ permalink: /projects/
     </div>
   {%- endif -%}
   <p class="rows-empty" id="rows-empty" hidden>grep: không có kết quả. <button type="button" class="linklike" data-clear>[esc] xoá lọc</button></p>
-  <div style="height:80px"></div>
+  <div class="end-gap"></div>
 </section>

@@ -1,139 +1,68 @@
+/* Hallmark · checked: 2026-12-14 · genre: atmospheric (inferred) · tokens from style.css :root
+ * built: the project · redesign: polish · v2.0.0 */
+
+/* Web terminal: mở bằng phím ":" hoặc link ở footer. Mặt phẳng đặc, viền 1px, không blur. */
 .web-term-toggle {
-  position: fixed;
-  bottom: 24px;
-  left: 24px;
-  width: 50px;
-  height: 50px;
-  background: rgba(0, 0, 0, 0.7);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 50%;
-  color: var(--green, #3fb950);
+  position: fixed; bottom: 24px; left: 24px; z-index: 9999;
+  width: 48px; height: 48px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--k-bg-2); color: var(--k-acc);
+  border: 1px solid var(--k-line-2); border-radius: 50%;
   cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  transition: all 0.2s;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-  backdrop-filter: blur(4px);
+  transition: border-color .15s, background-color .15s;
 }
-.web-term-toggle:hover {
-  background: rgba(30, 30, 30, 0.9);
-  transform: scale(1.05);
-  border-color: var(--green, #3fb950);
-}
+.web-term-toggle:hover { background: var(--k-bg-3); border-color: var(--k-acc); }
 
 .web-term-window {
-  position: fixed;
-  bottom: 84px;
-  left: 24px;
-  width: 500px;
-  max-width: calc(100vw - 48px);
-  height: 350px;
-  background: rgba(13, 17, 23, 0.95);
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 6px;
-  display: flex;
-  flex-direction: column;
-  z-index: 9998;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.8);
-  backdrop-filter: blur(10px);
-  font-family: 'JetBrains Mono', 'Courier New', monospace;
-  overflow: hidden;
-  animation: slide-up 0.2s ease-out;
+  position: fixed; bottom: 84px; left: 24px; z-index: 9998;
+  width: 520px; max-width: calc(100% - 48px); height: 360px;
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--k-bg-2); color: var(--k-sub);
+  border: 1px solid var(--k-line-2); border-radius: 4px;
+  font-family: var(--k-mono);
+  animation: wt-in .18s var(--k-ease);
 }
-
-@keyframes slide-up {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
+@keyframes wt-in { from { opacity: 0; transform: translateY(12px); } }
 
 .web-term-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 8px 12px;
-  background: rgba(255,255,255,0.05);
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 12px; background: var(--k-bg-3); border-bottom: 1px solid var(--k-line);
 }
-
-.web-term-title {
-  font-size: 11px;
-  color: rgba(255,255,255,0.5);
-  letter-spacing: 0.05em;
-}
+.web-term-title { font-size: 12px; color: var(--k-mute); }
 
 #web-term-close {
-  background: transparent;
-  border: none;
-  color: rgba(255,255,255,0.5);
-  cursor: pointer;
-  font-size: 12px;
+  background: none; border: 0; padding: 4px; cursor: pointer;
+  font: inherit; font-size: 12px; color: var(--k-mute);
+  transition: color .15s;
 }
-#web-term-close:hover {
-  color: #ff5f56;
-}
+#web-term-close:hover { color: var(--k-alert); }
+#web-term-close:active { color: var(--k-text); }
 
 .web-term-body {
-  flex: 1;
-  padding: 12px;
-  overflow-y: auto;
-  font-size: 13px;
-  color: rgba(200,215,200,0.8);
-  line-height: 1.6;
-  white-space: pre-wrap;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
+  flex: 1; padding: 12px; overflow-y: auto;
+  display: flex; flex-direction: column; justify-content: flex-start;
+  font-size: 13px; line-height: 1.6; color: var(--k-sub); white-space: pre-wrap;
+  scrollbar-width: thin; scrollbar-color: var(--k-line-2) transparent;
 }
-
-.web-term-output {
-  margin-bottom: 4px;
-}
-
-.web-term-input-line {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.web-term-prompt {
-  color: var(--green, #3fb950);
-  white-space: nowrap;
-}
+.web-term-output { margin-bottom: 4px; }
+.web-term-input-line { display: flex; gap: 8px; align-items: center; }
+.web-term-prompt { color: var(--k-acc); white-space: nowrap; }
+.wt-dir { color: var(--sx-var); }
 
 #web-term-input {
-  flex: 1;
-  background: transparent;
-  border: none;
-  color: #fff;
-  font-family: inherit;
-  font-size: inherit;
-  outline: none;
-  padding: 0;
-  margin: 0;
-  min-width: 0;
+  flex: 1; min-width: 0; margin: 0; padding: 0;
+  background: transparent; border: 0; outline: none;
+  color: var(--k-text); caret-color: var(--k-acc); font: inherit;
 }
-
-/* Custom scrollbar for terminal */
-.web-term-body::-webkit-scrollbar { width: 6px; }
-.web-term-body::-webkit-scrollbar-track { background: transparent; }
-.web-term-body::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 3px; }
+.web-term-input-line:focus-within .web-term-prompt { color: var(--k-acc-2); }
 
 @media (max-width: 768px) {
-  .web-term-toggle {
-    bottom: 16px;
-    left: 16px;
-    width: 42px;
-    height: 42px;
-  }
+  .web-term-toggle { bottom: 16px; left: 16px; width: 44px; height: 44px; }
   .web-term-window {
-    bottom: 66px;
-    left: 10px;
-    right: 10px;
-    width: auto;
-    max-width: calc(100vw - 20px);
-    height: 55vh;
-    max-height: 400px;
+    bottom: 66px; left: 10px; right: 10px; width: auto; max-width: none;
+    height: 55vh; max-height: 400px;
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .web-term-window { animation: none; }
 }

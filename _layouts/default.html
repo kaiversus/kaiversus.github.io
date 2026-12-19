@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0a0c0b">
+<meta name="theme-color" content="#141815">
 {% seo %}
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}?v=3" type="image/svg+xml">
 <link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}?v=3" sizes="32x32" type="image/png">
@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css?v=21' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/web-term.css?v=3' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css?v=23' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/web-term.css?v=5' | relative_url }}">
 </head>
 <body data-page="{% if page.layout == 'post' or page.collection %}post{% elsif page.url == '/' %}home{% else %}page{% endif %}">
 
@@ -39,7 +39,7 @@
 
 <footer class="site-foot">
   <div class="wrap site-foot-in">
-    <span><b class="foot-brand">kaiversus</b> <span class="mute">—</span> malware development <span class="mute">· 52Hz</span></span>
+    <span class="foot-id"><b class="foot-brand">kaiversus</b><span>malware development</span><span class="mute">52Hz</span></span>
     <span class="foot-links">
       <a href="https://github.com/kaiversus" rel="noopener">github</a>
       <a href="{{ '/sitemap.xml' | relative_url }}">sitemap</a>
@@ -74,7 +74,7 @@
         <dt>g g / G</dt><dd>đầu / cuối trang</dd>
         <dt>d / u</dt><dd>nửa trang xuống / lên</dd>
         <dt>t</dt><dd>bật/tắt mục lục</dd>
-        <dt>click ảnh</dt><dd>phóng to · f: cỡ thật · esc: đóng</dd>
+        <dt>click ảnh</dt><dd>phóng to (f: cỡ thật, esc: đóng)</dd>
         <dt>y</dt><dd>copy link đoạn đang đọc</dd>
         <dt>h</dt><dd>quay về danh sách</dd>
         <dt>:</dt><dd>mở terminal</dd>
@@ -150,13 +150,13 @@ URL: {{ site.url }}{{ blog.url }}
           {% endfor %}
           "info.txt": "Use 'cat <filename>' to read."
         },
-        'focus.txt': 'Reverse Engineering · Malware Analysis · CTF',
+        'focus.txt': 'Reverse Engineering, Malware Analysis, CTF',
         'README.txt': 'Welcome to my blog terminal. Type "kai --help" to see available commands.'
       }
     }
   };
 </script>
-<script src="{{ '/assets/js/web-term.js?v=5' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/web-term.js?v=6' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/keys.js?v=2' | relative_url }}" defer></script>
 </body>
 </html>

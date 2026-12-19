@@ -4,13 +4,13 @@
 {%- assign docs = site[include.col] | sort: 'date' | reverse -%}
 <section class="wrap page-head">
   <div class="page-path">~/home/kai/{{ include.col }} <span>[DIR]</span></div>
-  <h1>{{ include.title }}<em>.</em></h1>
+  <h1>{{ include.title }}</h1>
   {%- if include.lead -%}<p>{{ include.lead }}</p>{%- endif -%}
 </section>
 
 <section class="wrap">
   {%- if docs.size == 0 -%}
-    <p class="empty">$ ls {{ include.col }}/<br>total 0 — chưa có bài nào.</p>
+    <p class="empty">$ ls {{ include.col }}/<br>total 0<br>chưa có bài nào.</p>
   {%- else -%}
     {% include filterbar.html %}
     {%- if include.group and include.group != '' -%}
@@ -28,7 +28,7 @@
           </ol>
         </details>
       {%- endfor -%}
-      <div style="height:80px"></div>
+      <div class="end-gap"></div>
     {%- else -%}
       <ol class="rows">
         {%- for p in docs -%}{%- assign idx = docs.size | minus: forloop.index0 -%}{% include post-row.html p=p hide_kind=true idx=idx %}{%- endfor -%}

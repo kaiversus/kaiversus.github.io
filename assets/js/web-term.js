@@ -29,7 +29,7 @@
   const fs = window.FS_DATA || {
     'home': {
       'kai': {
-        'focus.txt': 'Reverse Engineering · Binary Exploitation · Malware Analysis',
+        'focus.txt': 'Reverse Engineering, Binary Exploitation, Malware Analysis',
         'README.txt': 'Welcome to my blog terminal. Type "kai --help" to see available commands.'
       }
     }
@@ -118,7 +118,7 @@
           let out = [];
           for (let key in dir) {
             if (typeof dir[key] === 'object') {
-              out.push(`<span style="color: #569cd6;">${key}</span>`); // blue for dir
+              out.push(`<span class="wt-dir">${key}</span>`); // blue for dir
             } else {
               out.push(key);
             }
@@ -187,7 +187,7 @@
       // Print prompt + command
       const escapedVal = val.replace(/</g, '&lt;').replace(/>/g, '&gt;');
       const pLine = document.createElement('div');
-      pLine.innerHTML = `<span style="color: var(--green, #3fb950);">${getPromptStr()}</span> ${escapedVal}`;
+      pLine.innerHTML = `<span class="web-term-prompt">${getPromptStr()}</span> ${escapedVal}`;
       outputEl.appendChild(pLine);
       
       handleCommand(val);
@@ -204,7 +204,7 @@
   // Auto-run 'kai --help' on startup
   const initCmd = 'kai --help';
   const initLine = document.createElement('div');
-  initLine.innerHTML = `<span style="color: var(--green, #3fb950);">${getPromptStr()}</span> ${initCmd}`;
+  initLine.innerHTML = `<span class="web-term-prompt">${getPromptStr()}</span> ${initCmd}`;
   outputEl.appendChild(initLine);
   handleCommand(initCmd);
 
