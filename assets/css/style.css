@@ -11,11 +11,11 @@
    Đen ánh xanh, một màu xanh lá pastel, chữ là chính. Bản cũ: git tag theme-v1-legacy */
 
 :root {
-  --k-bg:      #191d1a;   /* đen-xám mềm, dịu mắt khi đọc lâu (L~11%) */
-  --k-bg-2:    #20241f;
-  --k-bg-3:    #272c27;
-  --k-line:    #313832;
-  --k-line-2:  #3f4740;
+  --k-bg:      #121412;
+  --k-bg-2:    #191b19;
+  --k-bg-3:    #202220;
+  --k-line:    #2a2c2a;
+  --k-line-2:  #383a38;
   --k-text:    #d3dbd5;   /* trắng ngà, tương phản ~10:1 thay vì ~15:1 */
   --k-sub:     #a6b0a8;
   --k-mute:    #8a948c;
@@ -32,7 +32,7 @@
   --k-prose:   #cdd5cf;
   --k-code:    #d5eedc;
   --k-pre:     #d4d4d0;
-  --k-glow:    rgba(126, 214, 154, .13);
+  --k-glow:    rgba(126,214,154,.10);
   --k-shadow:  rgba(0, 0, 0, .55);
   --k-overlay: rgba(5, 5, 6, .72);
   --k-overlay-2: rgba(5, 5, 6, .9);

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#191d1a">
+<meta name="theme-color" content="#121412">
 <script>
   /* Theme sáng/tối: chạy trước khi vẽ để không bị nháy. Ưu tiên lựa chọn đã lưu, nếu chưa có thì theo hệ điều hành. */
   (function () {
@@ -14,7 +14,7 @@
       root.setAttribute('data-theme', t);
       root.classList.toggle('light', t === 'light'); /* widget nhúng (vd .pe-lab) dùng html.light */
       var m = document.querySelector('meta[name="theme-color"]');
-      if (m) m.setAttribute('content', t === 'light' ? '#f7f8f5' : '#191d1a');
+      if (m) m.setAttribute('content', t === 'light' ? '#f7f8f5' : '#121412');
     }
     apply(saved() || (mq && mq.matches ? 'light' : 'dark'));
     if (mq && mq.addEventListener) mq.addEventListener('change', function (e) { if (!saved()) apply(e.matches ? 'light' : 'dark'); });
@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css?v=24' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css?v=25' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/web-term.css?v=5' | relative_url }}">
 </head>
 <body data-page="{% if page.layout == 'post' or page.collection %}post{% elsif page.url == '/' %}home{% else %}page{% endif %}">
