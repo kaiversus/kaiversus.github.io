@@ -100,7 +100,13 @@ COM ra đời cho thế giới **Native C/C++** (unmanaged memory: tự quản l
 
 2. **Từ Native C/C++ gọi ngược vào .NET (`CCW`: COM Callable Wrapper):**
    Ngược lại, nếu bạn viết một DLL bằng C# (`.NET assembly`) nhưng muốn một chương trình C/C++ gọi nó qua `CoCreateInstance` như một COM object bình thường, bạn đánh dấu class C# bằng `[ComVisible(true)]` và `[Guid("...")]`.
-   Lúc này, trong Registry khóa `InprocServer32` không trỏ thẳng vào file `.NET` DLL (vì native `LoadLibrary` không tự chạy được mã IL của .NET), mà trỏ tới **`mscoree.dll`** (engine khởi động CLR của Windows). Khi native `client` gọi `CoCreateInstance`, `ole32.dll` nạp `mscoree.dll`, khởi tạo `CLR` + `AppDomain` để tải `.NET assembly`, rồi sinh ra **CCW**. Lớp `CCW` này dựng sẵn một `vtable` chuẩn COM cho phía C/C++ gọi vào; khi nhận lời gọi, `CCW` dịch tham số từ native sang managed rồi chuyển tiếp vào method C# tương ứng.
+   Lúc này, trong Registry khóa `InprocServer32` không trỏ thẳng vào file `.NET` DLL (vì native `LoadLibrary` không tự chạy được mã IL của .NET), mà trỏ tới **`mscoree.dll`** (engine khởi động CLR của Windows). Để `mscoree.dll` biết chính xác phải nạp file `.NET assembly` nào từ ổ đĩa, khóa `InprocServer32` cần khai báo thêm các giá trị định danh:
+   - `Assembly` & `Class`: Tên assembly và tên đầy đủ của class `.NET` cần khởi tạo.
+   - `CodeBase` (`file:///C:\...\file.dll`): Đường dẫn trực tiếp tới file `.NET assembly` nằm ở thư mục bất kỳ (không cần cài vào GAC).
+   - `RuntimeVersion` (`v4.0.30319`): Khóa cứng phiên bản CLR (.NET Framework 4.x) sẽ được khởi tạo.
+   - `ThreadingModel = Both`: Cho phép object chạy trực tiếp trên cả `STA` lẫn `MTA` `thread` mà không tốn chi phí `marshaling`.
+
+   Khi native `client` gọi `CoCreateInstance`, `ole32.dll` nạp `mscoree.dll`, khởi tạo `CLR` + `AppDomain` theo đúng `RuntimeVersion` để tải `.NET assembly` từ `CodeBase`, rồi sinh ra **CCW**. Lớp `CCW` này dựng sẵn một `vtable` chuẩn COM cho phía C/C++ gọi vào; khi nhận lời gọi, `CCW` dịch tham số từ native sang managed rồi chuyển tiếp vào method C# tương ứng.
 
 3. **Tách process bằng COM Surrogate (`dllhost.exe` + `AppId`):**
    Nếu chỉ cấu hình `InprocServer32 -> mscoree.dll`, toàn bộ `CLR` sẽ bị nạp trực tiếp vào `client` process (ví dụ một process C++ thuần túy bỗng nhiên tải `clr.dll`, rất dễ gây chú ý). Để tránh điều này, Registry COM cho phép gắn thêm khóa `AppId` (`DllSurrogate`). Khi thấy `AppId`, `ole32.dll` không nạp `mscoree.dll` vào `client` nữa mà nhờ `SCM` khởi chạy **`dllhost.exe`** (`COM Surrogate` process hợp pháp của Windows). Toàn bộ `CLR`, `CCW` và `.NET assembly` sẽ chạy cô lập bên trong `dllhost.exe`, còn `client` native chỉ giao tiếp với `dllhost.exe` qua `proxy`/`stub` (`LRPC`).
@@ -143,10 +149,11 @@ Quá trình một lời gọi đi qua ranh giới process diễn ra theo 6 bư�
 
 Trong Windows, `HKCR` (`HKEY_CLASSES_ROOT`) không phải là một nhánh Registry độc lập mà là `merged view` (gộp chung) giữa cấu hình toàn máy (`HKLM\Software\Classes`) và cấu hình của người dùng hiện tại (`HKCU\Software\Classes`). Khi tra cứu một `CLSID`, **nhánh `HKCU` luôn được ưu tiên đọc trước `HKLM`** (một thiết kế có chủ đích để mỗi tài khoản có thể tự tùy biến COM).
 
-`Operator` lợi dụng cơ chế này theo 2 hướng chính mà không cần quyền Administrator:
+`Operator` lợi dụng cơ chế này theo 3 hướng chính mà không cần quyền Administrator:
 
 1. **In-Process COM Hijacking (`HKCU` / `TreatAs`):** Khi `ole32.dll` tra `HKCR\CLSID\{GUID}`, nó đọc khóa ghi đè nằm trong `HKCU\Software\Classes\CLSID\{GUID}\InprocServer32` trước khóa gốc ở `HKLM`, rồi nạp thẳng DLL của `operator` vào `client` process với toàn bộ quyền của process đó. Để chương trình gốc không bị crash ngay lần gọi đầu, DLL giả mạo bắt buộc phải export hàm `DllGetClassObject` đúng chuẩn và `forward` các lời gọi `interface` sang object gốc thật (`COM Proxying`).
-2. **Out-of-Process COM Abuse (Process Attribution):** Thay vì tự gọi Win32 API nhạy cảm (`CreateDirectoryW`, `CreateFileW`, `RegSetValueExW`) từ `process` của mình, `operator` kích hoạt các COM object hợp pháp có sẵn của Windows để ủy quyền thực thi sang system process:
+2. **COM Registration Replication (`HKCU`):** Thay vì trỏ `InprocServer32` sang DLL giả, `operator` sao chép nguyên vẹn khóa đăng ký của một COM object hợp pháp (ví dụ `ADODB.Stream`) từ `HKLM` sang `HKCU`. Nhờ thứ tự ưu tiên của `HKCR`, mọi lời gọi kích hoạt object đó sau này sẽ đọc cấu hình từ `HKCU` thay vì `HKLM`, giúp né các rule giám sát chỉ theo dõi truy vấn COM nhạy cảm trên nhánh `HKLM`.
+3. **Out-of-Process COM Abuse (Process Attribution):** Thay vì tự gọi Win32 API nhạy cảm (`CreateDirectoryW`, `CreateFileW`, `RegSetValueExW`) từ `process` của mình, `operator` kích hoạt các COM object hợp pháp có sẵn của Windows để ủy quyền thực thi sang system process:
    - `CLSID_ShellWindows` (`Shell.Application`): Nhờ `explorer.exe` thực hiện thao tác tạo thư mục hoặc chạy `child process` thông qua `LRPC`.
    - `CLSID_WbemLocator` (`StdRegProv`): Nhờ `wmiprvse.exe` đọc/ghi khóa Registry ở ngữ cảnh 64-bit.
    - `MMC20.Application` / `ShellBrowserWindow`: Kích hoạt lệnh từ xa hoặc vượt ranh giới quyền thông qua `DCOM` / `RPC`.
