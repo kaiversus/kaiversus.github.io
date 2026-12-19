@@ -1,0 +1,64 @@
+# Từ điển thuật ngữ dùng chung cho mọi bài viết.
+# Hover vào thuật ngữ trong bài sẽ hiện giải thích ngắn (assets/js/gloss.js).
+#
+# Cấu trúc mỗi mục:
+#   KEY:                      # tên thuật ngữ (khớp không phân biệt hoa thường khi tra cứu)
+#     full: "..."             # (tuỳ chọn) tên đầy đủ / viết tắt của gì
+#     desc: "..."             # giải thích ngắn, 1–2 câu. Dùng `code` cho inline code
+#     aliases: [ ... ]        # (tuỳ chọn) các cách viết khác trỏ về cùng mục
+#     link: "https://..."     # (tuỳ chọn) link đọc thêm
+# Hoặc viết gọn:  KEY: "giải thích ngắn"
+#
+# Cách dùng trong bài: xem mục "Chú thích thuật ngữ" trong README.md
+
+PE:
+  full: Portable Executable
+  desc: Định dạng file thực thi của Windows (`.exe`, `.dll`, `.sys`...), gồm các header mô tả cách loader nạp file vào bộ nhớ.
+  aliases: [PE file]
+DLL:
+  full: Dynamic-Link Library
+  desc: Thư viện liên kết động — file PE chứa code/data mà nhiều tiến trình có thể nạp và dùng chung lúc runtime.
+RVA:
+  full: Relative Virtual Address
+  desc: Địa chỉ tương đối so với ImageBase khi image đã được nạp vào bộ nhớ. VA = ImageBase + RVA.
+VA:
+  full: Virtual Address
+  desc: Địa chỉ ảo tuyệt đối trong không gian bộ nhớ của tiến trình.
+IAT:
+  full: Import Address Table
+  desc: Bảng chứa địa chỉ các hàm import; loader điền địa chỉ thật vào đây khi nạp file. Hay bị hook trong malware.
+EAT:
+  full: Export Address Table
+  desc: Bảng liệt kê các hàm mà một module (thường là DLL) export ra cho module khác gọi.
+PEB:
+  full: Process Environment Block
+  desc: Cấu trúc trong user-mode chứa thông tin tiến trình (module đã nạp, tham số, cờ debug...). Malware hay đọc PEB để tìm API mà không cần import.
+TEB:
+  full: Thread Environment Block
+  desc: Cấu trúc lưu thông tin của từng thread; trên x64 truy cập qua thanh ghi `gs`.
+COM:
+  full: Component Object Model
+  desc: Cơ chế của Microsoft cho phép các thành phần phần mềm giao tiếp qua interface nhị phân, độc lập ngôn ngữ.
+CLSID:
+  full: Class Identifier
+  desc: GUID định danh duy nhất một COM class, được đăng ký trong registry.
+GUID:
+  full: Globally Unique Identifier
+  desc: Số định danh 128-bit gần như không bao giờ trùng, dùng làm ID cho class, interface, object...
+  aliases: [UUID]
+API:
+  full: Application Programming Interface
+  desc: Tập hàm/giao diện mà một thư viện hoặc hệ điều hành cung cấp để chương trình khác gọi.
+shellcode:
+  desc: Đoạn mã máy nhỏ, độc lập vị trí (position-independent), thường được inject và thực thi trực tiếp trong bộ nhớ.
+packer:
+  desc: Công cụ nén/mã hoá file thực thi và bọc nó trong stub giải nén lúc chạy — làm khó phân tích tĩnh.
+IOC:
+  full: Indicator of Compromise
+  desc: Dấu hiệu cho thấy hệ thống đã bị xâm nhập — hash, domain, IP, mutex, registry key...
+YARA:
+  desc: Công cụ/ngôn ngữ viết rule để nhận diện và phân loại malware dựa trên chuỗi, byte pattern và điều kiện.
+  link: https://virustotal.github.io/yara/
+CTF:
+  full: Capture The Flag
+  desc: Cuộc thi bảo mật, giải thử thách (reverse, pwn, web, crypto...) để tìm chuỗi "flag".

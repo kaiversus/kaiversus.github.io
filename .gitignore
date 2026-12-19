@@ -1,1 +1,10 @@
 .hallmark/
+
+# Local Notion-like Blog Studio (excluded from GitHub Pages repo)
+studio/
+
+# Jekyll build artifacts
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
