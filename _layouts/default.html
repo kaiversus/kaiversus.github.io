@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css?v=25' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css?v=26' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/web-term.css?v=5' | relative_url }}">
 </head>
 <body data-page="{% if page.layout == 'post' or page.collection %}post{% elsif page.url == '/' %}home{% else %}page{% endif %}">
@@ -188,6 +188,33 @@ URL: {{ site.url }}{{ blog.url }}
       }
     }
   };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var blocks = document.querySelectorAll('pre code.language-mermaid');
+    if (!blocks.length) return;
+    var theme = document.documentElement.getAttribute('data-theme') === 'light' ? 'default' : 'dark';
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: theme,
+      themeVariables: theme === 'dark' ? {
+        primaryColor: '#272c27', primaryTextColor: '#d3dbd5',
+        primaryBorderColor: '#3f4740', lineColor: '#7ed69a',
+        secondaryColor: '#202420', tertiaryColor: '#1a1e1a',
+        noteBkgColor: '#272c27', noteTextColor: '#d3dbd5',
+        fontFamily: "'IBM Plex Mono', monospace"
+      } : {}
+    });
+    blocks.forEach(function (code, i) {
+      var pre = code.parentNode;
+      var div = document.createElement('div');
+      div.className = 'mermaid';
+      div.textContent = code.textContent;
+      pre.parentNode.replaceChild(div, pre);
+    });
+    mermaid.run();
+  });
 </script>
 <script src="{{ '/assets/js/web-term.js?v=6' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/keys.js?v=3' | relative_url }}" defer></script>

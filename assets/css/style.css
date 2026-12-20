@@ -40,6 +40,7 @@
   /* Rouge */
   --s-com: #6a6a66; --s-kw: #7ed69a; --s-str: #e9c98b; --s-fn: #ebe4c7;
   --s-num: #c9b6f0; --s-op: #9a9a96; --s-bi: #9cc3d5; --s-del: #f2a7a0;
+  --s-pp: #c4a7d7; --s-type: #8cc8b8;
 
   --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-outlier: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace; /* giọng terminal */
@@ -78,6 +79,7 @@
   --k-thumb:   grayscale(.2);
   --s-com: #8a928c; --s-kw: #17773d; --s-str: #8f6110; --s-fn: #4f4316;
   --s-num: #6a45bf; --s-op: #5f6862; --s-bi: #1f6a8a; --s-del: #b2443a;
+  --s-pp: #7a4fa0; --s-type: #2a7a6a;
   color-scheme: light;
 }
 /* chỉ chuyển màu mượt khi người dùng bấm đổi theme, không chuyển lúc tải trang */
@@ -423,18 +425,31 @@ html.js .gloss-tip.is-below:not(.is-on) { transform: translateY(-4px); }
 .prose th { font: 500 13px var(--k-mono); color: var(--k-sub); background: var(--k-bg-2); }
 .prose tr:last-child td { border-bottom: 0; }
 
-/* Rouge — tông trầm pastel */
-.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs, .highlight .cp { color: var(--s-com); font-style: italic; }
-.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .kc { color: var(--s-kw); }
+/* Rouge syntax */
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs { color: var(--s-com); font-style: italic; }
+.highlight .cp { color: var(--s-pp); }
+.highlight .cpf { color: var(--s-str); }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kc { color: var(--s-kw); }
+.highlight .kt { color: var(--s-type); }
 .highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sb, .highlight .dl, .highlight .se, .highlight .sh, .highlight .si { color: var(--s-str); }
-.highlight .nf, .highlight .fm, .highlight .nc { color: var(--s-fn); }
+.highlight .nf, .highlight .fm, .highlight .nc, .highlight .nx { color: var(--s-fn); }
 .highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: var(--s-num); }
-.highlight .o, .highlight .ow, .highlight .p { color: var(--s-op); }
+.highlight .o, .highlight .ow { color: var(--s-op); }
+.highlight .p { color: var(--s-op); opacity: .8; }
 .highlight .nb, .highlight .bp, .highlight .nv, .highlight .vi { color: var(--s-bi); }
 .highlight .na, .highlight .nt { color: var(--s-kw); }
+.highlight .n { color: var(--k-hi); }
 .highlight .gd { color: var(--s-del); } .highlight .gi { color: var(--s-kw); }
 .highlight .err { color: inherit; background: none; }
 
+
+/* Mermaid diagrams */
+.prose .mermaid {
+  margin: 24px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.prose .mermaid svg { max-width: 100%; height: auto; }
 /* ── Trang thường (about…) ────────────────────────── */
 .page { padding-bottom: 96px; }
 .page .prose { max-width: 68ch; }
