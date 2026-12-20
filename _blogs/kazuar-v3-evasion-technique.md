@@ -107,7 +107,7 @@ Tại sao Kazuar v3 lại cần vô hiệu hóa ETW và AMSI ngay ở Stage 1? B
 
 Cách truyền thống để vô hiệu hóa ETW và AMSI là mở quyền ghi lên vùng nhớ code của `ntdll.dll` và `amsi.dll`, rồi chép đè lệnh `RET` vào đầu hàm kiểm tra. Nhược điểm lớn của cách này là làm thay đổi mã máy gốc trên RAM, rất dễ bị các cơ chế kiểm tra toàn vẹn bộ nhớ phát hiện. Thay vào đó, Kazuar v3 chọn hướng **patchless**: không sửa bất kỳ byte nào của DLL hệ thống, mà nhờ chính phần cứng CPU theo dõi giúp.
 
-Trên CPU x64 có sẵn các thanh ghi debug (`Dr0`..`Dr3` lưu địa chỉ cần canh, `Dr7` dùng để bật/tắt). Khi gắn địa chỉ của hàm ghi log ETW (`NtTraceControl`) và hàm quét AMSI (`AmsiScanBuffer`) vào hai thanh ghi này, CPU sẽ tự động dừng lại và phát ra một ngoại lệ phần cứng ngay trước khi hàm kịp chạy. Lúc này, một trình xử lý ngoại lệ cấp process ([[VEH::Vectored Exception Handler, cơ chế xử lý ngoại lệ cấp process chạy trước SEH]], ưu tiên cao hơn [[SEH::Structured Exception Handler, cơ chế xử lý ngoại lệ gắn theo từng thread/stack frame]]) sẽ đón lấy quyền điều khiển, giả vờ rằng hàm đã chạy xong và trả về kết quả an toàn cho chương trình gọi. Điểm tinh tế là thay vì dùng API quen thuộc dễ bị EDR soi (`SetThreadContext`), loader gọi thẳng `NtContinue` để áp dụng ngay bộ thanh ghi debug mới vào CPU.
+Trên CPU x64 có sẵn các thanh ghi debug (`Dr0`..`Dr3` lưu địa chỉ cần canh, `Dr7` dùng để bật/tắt). Khi gắn địa chỉ của hàm ghi log ETW (`NtTraceControl`) và hàm quét AMSI (`AmsiScanBuffer`) vào hai thanh ghi này, CPU sẽ tự động dừng lại và phát ra một ngoại lệ phần cứng ngay trước khi hàm kịp chạy. Lúc này, một `exception handler` cấp process ([[VEH::Vectored Exception Handler, cơ chế xử lý ngoại lệ cấp process chạy trước SEH]], ưu tiên cao hơn [[SEH::Structured Exception Handler, cơ chế xử lý ngoại lệ gắn theo từng thread/stack frame]]) sẽ đón lấy quyền điều khiển, giả vờ rằng hàm đã chạy xong và trả về kết quả an toàn cho caller. Điểm tinh tế là thay vì dùng API quen thuộc dễ bị EDR soi (`SetThreadContext`), loader gọi thẳng `NtContinue` để áp dụng ngay bộ thanh ghi debug mới vào CPU.
 
 <img src="/assets/images/blogs/kazuar/img_06.png" alt="x64 Stack &amp; Debug Registers: Patchless ETW/AMSI Spoofing" style="width: 100%;">
 
@@ -151,17 +151,17 @@ PFN_NtContinue pfnNtContinue = (PFN_NtContinue)GetProcAddress(hNtDll, "NtContinu
 pfnNtContinue(&ctx, FALSE); // Áp dụng CONTEXT ngay lập tức không qua SetThreadContext
 ```
 
-**Code Flow Summary (`src/evasion_etw_amsi.c`):** (1) Đăng ký trình xử lý ngoại lệ và nạp địa chỉ mục tiêu vào thanh ghi debug -> (2) Khi CPU chạm ngưỡng, tự giả lập kết quả trả về sạch mà không chạy hàm gốc.
+**Code Flow Summary (`src/evasion_etw_amsi.c`):** (1) Đăng ký `exception handler` và nạp địa chỉ mục tiêu vào debug register -> (2) Khi CPU chạm breakpoint, tự giả lập kết quả trả về sạch mà không chạy hàm gốc.
 
 - **Block 1 (Setup Debug Registers)**: Đăng ký `VehHandler` ở vị trí ưu tiên đầu tiên, gán hai địa chỉ mục tiêu vào `Dr0`/`Dr1` rồi dùng `NtContinue` ép CPU nạp ngay trạng thái mới mà không cần đi qua `SetThreadContext`.
-- **Block 2 (Spoof Return inside `VehHandler`)**: Khi ngoại lệ `EXCEPTION_SINGLE_STEP` nổ ra, handler lấy địa chỉ trả về từ đỉnh [[stack::vùng nhớ ngăn xếp lưu trữ return address và tham số truyền vào hàm]] gán lại cho `RIP` và dọn `RSP` giống hệt lệnh `RET`. Riêng với `AmsiScanBuffer`, vì tham số thứ 6 chứa kết quả quét nằm sau [[shadow space::vùng 32 bytes trống trên stack mà caller phải cấp phát trước khi gọi hàm theo quy ước x64 fastcall]] ở offset `+48`, handler ghi đè giá trị sạch (`AMSI_RESULT_CLEAN`) vào đó trước khi trả về `S_OK`.
+- **Block 2 (Spoof Return inside `VehHandler`)**: Khi ngoại lệ `EXCEPTION_SINGLE_STEP` nổ ra, handler lấy `return address` từ đỉnh [[stack::vùng nhớ ngăn xếp lưu trữ return address và tham số truyền vào hàm]] gán lại cho `RIP` và dọn `RSP` giống hệt lệnh `RET`. Riêng với `AmsiScanBuffer`, vì tham số thứ 6 chứa kết quả quét nằm sau [[shadow space::vùng 32 bytes trống trên stack mà caller phải cấp phát trước khi gọi hàm theo quy ước x64 fastcall]] ở offset `+48`, handler ghi đè giá trị sạch (`AMSI_RESULT_CLEAN`) vào đó trước khi trả về `S_OK`.
     
 
 ### Step 3: LoadLibrary Control Flow Redirection (`Qtupnngh` -> `src/control_flow.c` + `src/target.asm`)
 
-Bài toán hóc búa nhất của Stage 1 là làm sao chạy toàn bộ payload **sau khi `DllMain` đã thoát** (tức `Loader Lock` đã được giải phóng) mà **không phải gọi `CreateThread` hay `QueueUserAPC`** vốn rất dễ bị EDR đánh dấu. Trong mẫu gốc, hàm `Qtupnngh` được gọi hai lần cùng `Iotnj` và `Waoqmz` để giải quyết bài toán này bằng cách mượn chính đường quay về của `LoadLibrary()`.
+Bài toán hóc búa nhất của Stage 1 là làm sao chạy toàn bộ payload **sau khi `DllMain` đã thoát** (tức `Loader Lock` đã được giải phóng) mà **không phải gọi `CreateThread` hay `QueueUserAPC`** vốn rất dễ bị EDR đánh dấu. Trong mẫu gốc, hàm `Qtupnngh` được gọi hai lần cùng `Iotnj` và `Waoqmz` để giải quyết bài toán này bằng cách mượn chính `return address` của `LoadLibrary()`.
 
-Ở **Pha A (khi còn trong `DllMain`)**, loader đi ngược lên `call stack` để tìm xem `hpbprndi.exe` đang đứng chờ ở đâu ngay sau lệnh gọi `LoadLibrary()`. Sau khi tìm được địa chỉ trả về đó và sao lưu lại 13 bytes gốc, nó ghi đè một đoạn nhảy trung gian (`trampoline`) trỏ về vùng code Assembly đích (`target.asm`). Đến **Pha B (ngay khi `DllMain` trả về `TRUE`)**, Windows Loader nhả `Loader Lock` và thực hiện lệnh `RET` cuối cùng của `LoadLibrary()`. Thay vì tiếp tục chạy bình thường trong `hpbprndi.exe`, CPU chạy trúng đoạn `trampoline` và rẽ vào `target.asm`. Việc đầu tiên `target.asm` làm là ghi trả 13 bytes gốc để xóa sạch dấu vết hook khỏi RAM, chạy toàn bộ chuỗi Stage 1 bên ngoài `Loader Lock`, rồi mới khôi phục stack để trả `hpbprndi.exe` về đúng dòng lệnh ban đầu.
+Ở **Pha A (khi còn trong `DllMain`)**, loader đi ngược lên `call stack` để tìm xem `hpbprndi.exe` đang đứng chờ ở đâu ngay sau lệnh gọi `LoadLibrary()`. Sau khi tìm được `return address` đó và sao lưu lại 13 bytes gốc, nó ghi đè một `trampoline` trỏ về vùng code Assembly đích (`target.asm`). Đến **Pha B (ngay khi `DllMain` trả về `TRUE`)**, Windows Loader nhả `Loader Lock` và thực hiện lệnh `RET` cuối cùng của `LoadLibrary()`. Thay vì tiếp tục chạy bình thường trong `hpbprndi.exe`, CPU chạy trúng đoạn `trampoline` và rẽ vào `target.asm`. Việc đầu tiên `target.asm` làm là ghi trả 13 bytes gốc để xóa sạch dấu vết hook khỏi RAM, chạy toàn bộ chuỗi Stage 1 bên ngoài `Loader Lock`, rồi mới khôi phục stack để trả `hpbprndi.exe` về đúng dòng lệnh ban đầu.
 
 <img src="/assets/images/blogs/kazuar/img_07.png" alt="Memory &amp; Stack Layout: 13-Byte Trampoline &amp; Clean Return" style="width: 100%;">
 
@@ -233,8 +233,8 @@ TargetFunction ENDP
 
 **Code Flow Summary (`src/control_flow.c` + `src/target.asm`):** (1) Tự định vị nhãn đích trong `.text` -> (2) Lần ngược call stack tìm chỗ `LoadLibrary` trả về và ghi 13-byte `trampoline` -> (3) Khi `LoadLibrary` thoát, tự gỡ hook, chạy Stage 1, rồi trả về đúng caller.
 
-- **Block 1 (Locate Target under ASLR)**: Do địa chỉ nạp DLL thay đổi mỗi lần chạy vì ASLR, lần gọi đầu dùng mẹo `call/pop` để tự lấy địa chỉ runtime gần đích, rồi quét tìm cặp [[opcode::mã máy nhị phân tương ứng với từng lệnh CPU]] [[prologue::đoạn lệnh mở đầu của một hàm dùng để lưu trữ thanh ghi và thiết lập stack frame]] `0x50 0x56` đánh dấu điểm nhảy vào.
-- **Block 2 (Stack Walk & 13-Byte Trampoline)**: `StackWalk64` lần ngược lên tới `LoadLibrary*` để lấy địa chỉ quay về. Đoạn `trampoline` dùng thanh ghi tạm `R10` (`MOV R10, imm64; CALL R10`) vì theo quy ước x64 Windows, `R10` không làm hỏng các thanh ghi chứa tham số hàm.
+- **Block 1 (Locate Target under ASLR)**: Do địa chỉ nạp DLL thay đổi mỗi lần chạy vì ASLR, lần gọi đầu dùng mẹo `call/pop` để tự lấy địa chỉ runtime gần đích, rồi quét tìm cặp [[opcode::mã máy nhị phân tương ứng với từng lệnh CPU]] [[prologue::đoạn lệnh mở đầu của một hàm dùng để lưu trữ thanh ghi và thiết lập stack frame]] `0x50 0x56` đánh dấu `entry point` đích.
+- **Block 2 (Stack Walk & 13-Byte Trampoline)**: `StackWalk64` lần ngược lên tới `LoadLibrary*` để lấy `return address`. Đoạn `trampoline` dùng scratch register `R10` (`MOV R10, imm64; CALL R10`) vì theo quy ước x64 Windows, `R10` không làm hỏng các thanh ghi chứa tham số hàm.
 - **Block 3 (Unhook & Return Cleanly)**: Ngay khi `LoadLibrary` `RET` trúng hook, `target.asm` lập tức hoàn trả 13 bytes gốc để không lưu dấu vết trên RAM, chạy payload Stage 1, rồi ghi đè lại `return address` trên stack để `hpbprndi.exe` chạy tiếp bình thường.
     
 
@@ -334,7 +334,7 @@ vFolder.pdispVal->lpVtbl->Invoke(vFolder.pdispVal, dispid, &IID_NULL, LOCALE_USE
 
 **Code Breakdown (`src/com_folder.c`):**
 - **Block 1 (Out-of-Process Connect)**: Cờ `CLSCTX_LOCAL_SERVER` báo cho Windows trả về một `proxy` kết nối tới `explorer.exe` thay vì nạp code vào bên trong `hpbprndi.exe`.
-- **Block 2 (`IDispatch` Traversal)**: Vì dùng cơ chế late binding, code phải tra mã số `DISPID` theo tên từng thuộc tính/phương thức qua `DispatchGet` để đi từ cửa sổ Shell đến thư mục đích rồi gọi `NewFolder`.
+- **Block 2 (`IDispatch` Traversal)**: Vì dùng cơ chế late binding, code phải tra mã số `DISPID` theo tên từng thuộc tính/phương thức qua `DispatchGet` để đi từ đối tượng `ShellWindow` đến thư mục đích rồi gọi `NewFolder`.
     
 
 ### Step 7: ADODB.Stream File Write (`src/adodb_stream.c`)
@@ -372,7 +372,7 @@ pStream->lpVtbl->Invoke(pStream, dispidSave, &IID_NULL, LOCALE_USER_DEFAULT, DIS
 **Code Flow Summary (`src/adodb_stream.c`):** (1) Mở stream nhị phân -> (2) Đóng gói mảng byte theo chuẩn COM -> (3) Lưu thẳng xuống đĩa qua `SaveToFile`.
 
 - **Block 1 (Marshaling via `SAFEARRAY`)**: Do `IDispatch` không nhận con trỏ mảng byte C thuần túy, dữ liệu phải được sao chép vào một [[SAFEARRAY::cấu trúc mảng an toàn của COM/OLE chứa metadata kích thước và kiểu phần tử để truyền qua boundary của IDispatch]] rồi bọc trong [[VARIANT::kiểu dữ liệu vạn năng trong COM (union kèm trường vt) có thể chứa số nguyên, chuỗi BSTR, con trỏ object hoặc SAFEARRAY]] trước khi truyền vào `Write()`.
-- **Block 2 (Reversed Arguments in `SaveToFile`)**: Theo quy ước của COM Automation, danh sách tham số truyền vào `Invoke` phải xếp ngược thứ tự từ phải sang trái, nên cờ ghi đè nằm ở vị trí đầu và đường dẫn file nằm ở vị trí thứ hai.
+- **Block 2 (Reversed Arguments in `SaveToFile`)**: Theo quy ước của COM Automation, danh sách tham số truyền vào `Invoke` phải xếp ngược thứ tự từ phải sang trái, nên `overwrite flag` nằm ở vị trí đầu và đường dẫn file nằm ở vị trí thứ hai.
     
 
 <img src="/assets/images/blogs/kazuar/ref_com_file_creation.png" alt="ADODB.Stream File Creation (r136a1.dev)" style="width: 100%;">
@@ -451,7 +451,7 @@ void ResumeOtherThreads(void) {
 | API / Symbol | DLL / Header | Cơ chế & Tham số cốt lõi | Vai trò trong Stage 1 |
 | --- | --- | --- | --- |
 | `RtlCaptureContext` | `ntdll.dll` / `winnt.h` | Chụp `CONTEXT` hiện tại (thanh ghi `RIP`, `RSP`, `RBP`) làm điểm xuất phát. | Khởi tạo dữ liệu đầu vào cho `StackWalk64` (`control_flow.c`). |
-| `SymInitialize`, `StackWalk64`, `SymFromAddr` | `dbghelp.dll` / `dbghelp.h` | Duyệt ngược từng `STACKFRAME64` và phân giải tên hàm từ địa chỉ trả về. | Tìm `return address` của `LoadLibraryA/W/ExA/ExW` trên call stack. |
+| `SymInitialize`, `StackWalk64`, `SymFromAddr` | `dbghelp.dll` / `dbghelp.h` | Duyệt ngược từng `STACKFRAME64` và phân giải tên symbol từ `return address`. | Tìm `return address` của `LoadLibraryA/W/ExA/ExW` trên call stack. |
 | `VirtualProtect` | `kernel32.dll` / `memoryapi.h` | Đổi quyền trang nhớ tạm thời sang `PAGE_EXECUTE_READWRITE` (`0x40`). | Cho phép ghi đè `trampoline` 13 bytes (`MOV R10; CALL R10`) và gỡ hook sạch sẽ. |
 | `TargetFunction` (`target.asm`) | `target.obj` (`ml64.exe`) | Nhánh 1 lấy địa chỉ `.text` (`call; pop rax`); nhánh 2 (`0x50 0x56`) gỡ hook và chạy payload. | Thoát khỏi `Loader Lock` khi `LoadLibrary` `RET` về caller. |
 
