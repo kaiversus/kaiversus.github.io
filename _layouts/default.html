@@ -189,6 +189,24 @@ URL: {{ site.url }}{{ blog.url }}
     }
   };
 </script>
+<script>
+  // Post-process Rouge syntax: split .n (generic name) into function calls (yellow) and ALL_CAPS macros (teal)
+  document.addEventListener('DOMContentLoaded', function () {
+    var spans = document.querySelectorAll('.highlight .n');
+    for (var i = 0; i < spans.length; i++) {
+      var s = spans[i];
+      var t = s.textContent;
+      var next = s.nextSibling;
+      // function call: next non-whitespace sibling text starts with (
+      if (next && next.textContent && next.textContent.trimStart().charAt(0) === '(') {
+        s.className = 'nf';
+      } else if (/^[A-Z][A-Z0-9_]{2,}$/.test(t)) {
+        // ALL_CAPS macro/constant
+        s.className = 'nb';
+      }
+    }
+  });
+</script>
 <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
