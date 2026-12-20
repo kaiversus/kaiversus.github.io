@@ -38,9 +38,9 @@
   --k-overlay-2: rgba(5, 5, 6, .9);
   --k-thumb:   grayscale(.35) brightness(.9);
   /* Rouge */
-  --s-com: #6a6a66; --s-kw: #7ed69a; --s-str: #e9c98b; --s-fn: #ebe4c7;
-  --s-num: #c9b6f0; --s-op: #9a9a96; --s-bi: #9cc3d5; --s-del: #f2a7a0;
-  --s-pp: #c4a7d7; --s-type: #8cc8b8;
+  --s-com: #6a9955; --s-kw: #569cd6; --s-str: #ce9178; --s-fn: #dcdcaa;
+  --s-num: #b5cea8; --s-op: #a0a4a0; --s-bi: #9cdcfe; --s-del: #f28b82;
+  --s-pp: #c586c0; --s-type: #4ec9b0; --s-var: #9cdcfe;
 
   --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-outlier: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace; /* giọng terminal */
@@ -77,9 +77,9 @@
   --k-overlay: rgba(28, 34, 30, .38);
   --k-overlay-2: rgba(240, 243, 238, .94);
   --k-thumb:   grayscale(.2);
-  --s-com: #8a928c; --s-kw: #17773d; --s-str: #8f6110; --s-fn: #4f4316;
-  --s-num: #6a45bf; --s-op: #5f6862; --s-bi: #1f6a8a; --s-del: #b2443a;
-  --s-pp: #7a4fa0; --s-type: #2a7a6a;
+  --s-com: #008000; --s-kw: #0451a5; --s-str: #a31515; --s-fn: #795e26;
+  --s-num: #098658; --s-op: #505050; --s-bi: #001080; --s-del: #a31515;
+  --s-pp: #af00db; --s-type: #267f99; --s-var: #001080;
   color-scheme: light;
 }
 /* chỉ chuyển màu mượt khi người dùng bấm đổi theme, không chuyển lúc tải trang */
@@ -425,21 +425,28 @@ html.js .gloss-tip.is-below:not(.is-on) { transform: translateY(-4px); }
 .prose th { font: 500 13px var(--k-mono); color: var(--k-sub); background: var(--k-bg-2); }
 .prose tr:last-child td { border-bottom: 0; }
 
-/* Rouge syntax */
+/* Rouge syntax — VS Code Dark+/Light+ inspired */
 .highlight .c, .highlight .cm, .highlight .c1, .highlight .cs { color: var(--s-com); font-style: italic; }
-.highlight .cp { color: var(--s-pp); }
+.highlight .cp { color: var(--s-pp); font-weight: 500; }
 .highlight .cpf { color: var(--s-str); }
 .highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kc { color: var(--s-kw); }
 .highlight .kt { color: var(--s-type); }
-.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sb, .highlight .dl, .highlight .se, .highlight .sh, .highlight .si { color: var(--s-str); }
-.highlight .nf, .highlight .fm, .highlight .nc, .highlight .nx { color: var(--s-fn); }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sb, .highlight .dl, .highlight .sh, .highlight .si { color: var(--s-str); }
+.highlight .se { color: var(--s-fn); }
+.highlight .nf, .highlight .fm { color: var(--s-fn); }
+.highlight .nc, .highlight .nn { color: var(--s-type); }
+.highlight .nx { color: var(--s-fn); }
 .highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: var(--s-num); }
-.highlight .o, .highlight .ow { color: var(--s-op); }
-.highlight .p { color: var(--s-op); opacity: .8; }
-.highlight .nb, .highlight .bp, .highlight .nv, .highlight .vi { color: var(--s-bi); }
-.highlight .na, .highlight .nt { color: var(--s-kw); }
-.highlight .n { color: var(--k-hi); }
-.highlight .gd { color: var(--s-del); } .highlight .gi { color: var(--s-kw); }
+.highlight .o, .highlight .ow { color: var(--k-text); }
+.highlight .p { color: var(--k-text); }
+.highlight .nb, .highlight .bp { color: var(--s-type); }
+.highlight .nv, .highlight .vi { color: var(--s-var); }
+.highlight .n { color: var(--s-var); }
+.highlight .na { color: var(--s-var); }
+.highlight .nt { color: var(--s-kw); }
+.highlight .w { color: inherit; }
+.highlight .gd { color: var(--s-del); background: rgba(244,135,127,.1); }
+.highlight .gi { color: var(--s-num); background: rgba(181,206,168,.1); }
 .highlight .err { color: inherit; background: none; }
 
 
